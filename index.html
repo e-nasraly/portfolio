@@ -343,6 +343,32 @@ html[dir="rtl"] .case-page-back svg { transform: scaleX(-1); }
 #detail-propertyfinder .case-page-back { background: rgba(210,78,62,0.88); }
 #detail-propertyfinder .case-page-back:hover { background: rgba(210,78,62,0.95); }
 
+/* AXIS RESEARCH — Deep Teal (Axis green family) */
+#detail-axisresearch .bh-section-label { background: #0A7F6A; }
+#detail-axisresearch .bh-card-light { background: linear-gradient(135deg, rgba(11,204,167,0.10), rgba(11,204,167,0.18)); }
+#detail-axisresearch .bh-card-dark { background: rgba(9,112,94,0.94); }
+#detail-axisresearch .bh-stat-card { background: rgba(9,112,94,0.94); }
+#detail-axisresearch .bh-stat-num { background: rgba(255,255,255,0.15); font-size: 1.9rem; }
+#detail-axisresearch .bh-insight-card { background: rgba(9,112,94,0.94); }
+#detail-axisresearch .case-type-badge { background: #0A7F6A; }
+#detail-axisresearch .case-page-back { background: rgba(9,112,94,0.90); }
+#detail-axisresearch .case-page-back:hover { background: rgba(9,112,94,0.98); }
+
+/* AXIS INSIGHTS — Charcoal / Axis Green */
+#detail-axisinsights .bh-section-label { background: #121514; }
+#detail-axisinsights .bh-card-light { background: linear-gradient(135deg, rgba(11,204,167,0.08), rgba(18,21,20,0.06)); }
+#detail-axisinsights .bh-card-dark { background: rgba(18,21,20,0.92); }
+#detail-axisinsights .bh-stat-card { background: rgba(18,21,20,0.92); }
+#detail-axisinsights .bh-stat-num { background: rgba(11,204,167,0.18); color: #0BCCA7; font-size: 1.9rem; }
+#detail-axisinsights .bh-insight-card { background: rgba(18,21,20,0.92); }
+#detail-axisinsights .case-type-badge { background: #0A7F6A; }
+#detail-axisinsights .case-page-back { background: rgba(18,21,20,0.88); }
+#detail-axisinsights .case-page-back:hover { background: rgba(18,21,20,0.96); }
+#detail-axisresearch .bh-full-image, #detail-axisinsights .bh-full-image { border: 1px solid rgba(18,21,20,0.10); }
+.case-next-btn { display: inline-block; background: #1B1B1F; color: #fff; padding: 14px 32px; border-radius: 100px; font-weight: 600; font-size: 0.9rem; border: none; cursor: pointer; font-family: var(--font-body); transition: all 0.3s ease; }
+.case-next-btn:hover { background: #0A7F6A; }
+.case-next-btn:focus-visible { outline: 3px solid #0BCCA7; outline-offset: 3px; }
+
 /* MARS — Deep Navy / Burnt Orange */
 #detail-mars .bh-section-label { background: #1E2761; }
 #detail-mars .bh-card-light { background: linear-gradient(135deg, rgba(30,39,97,0.08), rgba(233,137,50,0.10)); }
@@ -988,6 +1014,8 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <button class="work-tab" onclick="filterCases('quantitative')"><span class="en-only-inline">Quantitative</span><span class="ar-only-inline">كمي</span></button>
     </div>
     <div class="cases-grid" id="casesGrid">
+      <div class="case-card" data-type="qualitative quantitative" onclick="showDetail('axisresearch')"><div class="case-card-image"><img loading="lazy" decoding="async" src="images/axis/research-cover.jpg" alt="Axis personas" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Mixed Methods</span><span class="case-tag ar-only-inline">منهجيات متعددة</span><span class="case-tag en-only-inline">Personas</span><span class="case-tag ar-only-inline">شخصيات المستخدمين</span><span class="case-tag purple">NPS</span><span class="case-tag purple">CES</span></div><h3 class="en-only">Axis Mobile Wallet — Personas, NPS &amp; CES</h3><h3 class="ar-only">محفظة Axis الإلكترونية — الشخصيات وNPS وCES</h3><p class="en-only">Three instruments to understand a mobile wallet's customers: who they are, how they feel each month, and where the app makes them work.</p><p class="ar-only">ثلاث أدوات لفهم عملاء محفظة إلكترونية: مَن هم، وكيف يشعرون كل شهر، وأين يُجهدهم التطبيق.</p><div class="case-meta"><div class="case-meta-item"><strong>Axis</strong><span class="en-only-inline">Cairo, Egypt</span><span class="ar-only-inline">القاهرة، مصر</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Sample</span><span class="ar-only-inline">العينة</span></strong><span class="en-only-inline">37 IDIs + 3,500 NPS answers</span><span class="ar-only-inline">37 مقابلة معمّقة + 3,500 إجابة NPS</span></div></div></div></div>
+      <div class="case-card" data-type="product" onclick="showDetail('axisinsights')"><div class="case-card-image"><img loading="lazy" decoding="async" src="images/axis/insights-home.png" alt="Axis Insights home screen, sample data" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Product Build</span><span class="case-tag ar-only-inline">بناء منتج</span><span class="case-tag en-only-inline">Research Ops</span><span class="case-tag ar-only-inline">عمليات البحث</span><span class="case-tag en-only-inline">AI Product</span><span class="case-tag ar-only-inline">منتج ذكاء اصطناعي</span></div><h3 class="en-only">Axis Insights — In-House Research Platform</h3><h3 class="ar-only">Axis Insights — منصة أبحاث داخلية</h3><p class="en-only">Designing and building the place where every study, recording and report lives, with an assistant that answers from the evidence.</p><p class="ar-only">تصميم وبناء المكان الذي تُحفظ فيه كل دراسة وتسجيل وتقرير، مع مساعد يجيب استنادًا إلى الأدلة.</p><div class="case-meta"><div class="case-meta-item"><strong>Axis</strong><span class="en-only-inline">Internal tool</span><span class="ar-only-inline">أداة داخلية</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Built in</span><span class="ar-only-inline">مدة البناء</span></strong><span class="en-only-inline">12 weeks</span><span class="ar-only-inline">12 أسبوعًا</span></div></div></div></div>
       <div class="case-card" data-type="qualitative" onclick="showDetail('shukran')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FawsjmE4BbUBt2jPJJEVODqE6AA4Qsr-" alt="Shukran" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Qualitative</span><span class="case-tag ar-only-inline">نوعي</span><span class="case-tag en-only-inline">Field Research</span><span class="case-tag ar-only-inline">بحث ميداني</span><span class="case-tag en-only-inline">User Journeys</span><span class="case-tag ar-only-inline">رحلات المستخدم</span><span class="case-tag en-only-inline">Onboarding</span><span class="case-tag ar-only-inline">تجربة التسجيل</span></div><h3 class="en-only">Retail Loyalty E-Wallet</h3><h3 class="ar-only">محفظة إلكترونية لبرنامج ولاء</h3><p class="en-only">Bridging the 23% adoption gap by redesigning the onboarding for the GCC market.</p><p class="ar-only">سدّ فجوة تبنٍّ بلغت 23% عبر إعادة تصميم تجربة التسجيل لسوق الخليج.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">Retail Conglomerate</span><span class="ar-only-inline">مجموعة تجزئة</span></strong><span class="en-only-inline">GCC Market</span><span class="ar-only-inline">سوق الخليج</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Methods</span><span class="ar-only-inline">المنهجية</span></strong><span class="en-only-inline">Field Visits, IDIs</span><span class="ar-only-inline">زيارات ميدانية، مقابلات معمّقة</span></div></div></div></div>
       <div class="case-card" data-type="qualitative" onclick="showDetail('coraly')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1RZapY97PX8lXfawST-TCiw-ti0DI2btu" alt="Coraly"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Qualitative</span><span class="case-tag ar-only-inline">نوعي</span><span class="case-tag en-only-inline">AI Product</span><span class="case-tag ar-only-inline">منتج ذكاء اصطناعي</span></div><h3 class="en-only">AI Real Estate CRM — Listing Flow</h3><h3 class="ar-only">نظام CRM عقاري ذكي — مسار إنشاء الإعلان</h3><p class="en-only">Revamping listing creation to cut a 45% drop-off and boost AI feature adoption.</p><p class="ar-only">إعادة تصميم تجربة إنشاء الإعلان لخفض معدل انسحاب بلغ 45% وزيادة استخدام ميزات الذكاء الاصطناعي.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">AI Startup</span><span class="ar-only-inline">شركة ناشئة في الذكاء الاصطناعي</span></strong><span class="en-only-inline">Real Estate CRM</span><span class="ar-only-inline">نظام CRM عقاري</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Sample</span><span class="ar-only-inline">العينة</span></strong><span class="en-only-inline">10 IDIs + 90 Users</span><span class="ar-only-inline">10 مقابلات معمّقة + 90 مستخدمًا</span></div></div></div></div>
       <div class="case-card" data-type="quantitative" onclick="showDetail('propertyfinder')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1OpOmyPiaWlsP_cfSunftLQYaSj9JHGif" alt="Property Finder" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag purple en-only-inline">Quantitative</span><span class="case-tag purple ar-only-inline">كمي</span><span class="case-tag purple">NPS</span></div><h3 class="en-only">Leading Proptech Portal — NPS Program</h3><h3 class="ar-only">بوابة عقارية رائدة — برنامج NPS</h3><p class="en-only">Establishing the first-ever NPS framework for the leading property portal in MENA.</p><p class="ar-only">تأسيس أول إطار لقياس NPS في البوابة العقارية الرائدة بالشرق الأوسط وشمال أفريقيا.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">Proptech Leader</span><span class="ar-only-inline">شركة رائدة في التقنية العقارية</span></strong><span class="en-only-inline">UAE</span><span class="ar-only-inline">الإمارات</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Methods</span><span class="ar-only-inline">المنهجية</span></strong><span class="en-only-inline">NPS Survey Design</span><span class="ar-only-inline">تصميم استبيان NPS</span></div></div></div></div>
@@ -1028,6 +1056,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div class="cv-grid reveal">
       <div class="cv-column">
         <h3 class="cv-col-title"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="20" height="20"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><span class="en-only-inline">Experience</span><span class="ar-only-inline">الخبرة</span></h3>
+        <div class="cv-item"><div class="cv-date">2026 — <span class="en-only-inline">Present</span><span class="ar-only-inline">الآن</span></div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Senior UX Researcher</h4><h4 class="ar-only">باحث أول لتجربة المستخدم</h4><p class="cv-company"><span class="en-only-inline">Axis — Cairo, Egypt</span><span class="ar-only-inline">Axis — القاهرة، مصر</span></p><p class="cv-desc en-only">Product Discovery at an Egyptian mobile wallet: customer personas, the NPS and CES programmes, and Axis Insights, the in-house research platform.</p><p class="cv-desc ar-only">استكشاف المنتج في محفظة إلكترونية مصرية: شخصيات العملاء، وبرنامجا NPS وCES، وAxis Insights منصة الأبحاث الداخلية.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="images/axis/axis-logo.png" alt="Axis" style="object-fit:contain;object-position:center;padding:18px;background:#fff"></div></div></div>
         <div class="cv-item"><div class="cv-date">2024 — 2026</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">User Research & Insights Lead</h4><h4 class="ar-only">قائد أبحاث المستخدم والرؤى</h4><p class="cv-company"><span class="en-only-inline">Coraly AI — Dubai, UAE</span><span class="ar-only-inline">Coraly AI — دبي، الإمارات</span></p><p class="cv-desc en-only">Leading user research and insights for an AI-powered real estate CRM.</p><p class="cv-desc ar-only">قيادة أبحاث المستخدم والرؤى لنظام CRM عقاري مدعوم بالذكاء الاصطناعي.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1bHGdvkT2L6rahGw2BpeIfcXqlFTeOESM" alt="Coraly AI"></div></div></div>
         <div class="cv-item"><div class="cv-date">2022 — 2024</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Product Strategist & UX Researcher</h4><h4 class="ar-only">استراتيجي منتجات وباحث تجربة المستخدم</h4><p class="cv-company"><span class="en-only-inline">Property Finder — Cairo, Egypt</span><span class="ar-only-inline">Property Finder — القاهرة، مصر</span></p><p class="cv-desc en-only">Led research for the largest property portal in MENA. Built first NPS framework.</p><p class="cv-desc ar-only">قيادة الأبحاث في أكبر بوابة عقارية بالشرق الأوسط وشمال أفريقيا، وتأسيس أول إطار لقياس NPS.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1HC9lcTBkltw72Og2Pd2EdFT6zXW7W2It" alt="Property Finder"></div></div></div>
         <div class="cv-item cv-hidden-extra"><div class="cv-date">2021 — 2022</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Consumer Insights Researcher</h4><h4 class="ar-only">باحث رؤى المستهلك</h4><p class="cv-company"><span class="en-only-inline">MaxAB — Cairo, Egypt</span><span class="ar-only-inline">MaxAB — القاهرة، مصر</span></p><p class="cv-desc en-only">Consumer and merchant research for a B2B e-commerce platform serving traditional retailers across Egypt.</p><p class="cv-desc ar-only">أبحاث المستهلكين والتجار لمنصة تجارة إلكترونية بين الشركات (B2B) تخدم تجار التجزئة التقليديين في مصر.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FHHvkQQSKpoo5meZHnTwbGAdb734HNnL" alt="MaxAB"></div></div></div><div class="cv-item"><div class="cv-date">2019 — 2021</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Senior Research Analyst</h4><h4 class="ar-only">محلل أبحاث أول</h4><p class="cv-company"><span class="en-only-inline">Huawei Technologies — Cairo, Egypt</span><span class="ar-only-inline">Huawei Technologies — القاهرة، مصر</span></p><p class="cv-desc en-only">Market research and competitive analysis across MENA telecom and electronics.</p><p class="cv-desc ar-only">أبحاث السوق وتحليل المنافسين في قطاعي الاتصالات والإلكترونيات بالشرق الأوسط وشمال أفريقيا.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1rXEa825Gy7R-4hQ1xGGWpUcZiIML_1KF" alt="Huawei"></div></div></div><div class="cv-item cv-hidden-extra"><div class="cv-date">2017 — 2019</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Research Analyst</h4><h4 class="ar-only">محلل أبحاث</h4><p class="cv-company"><span class="en-only-inline">Point of View — Cairo, Egypt</span><span class="ar-only-inline">Point of View — القاهرة، مصر</span></p><p class="cv-desc en-only">Quantitative and qualitative market research across MENA — survey design, fieldwork coordination, and data analysis for FMCG, telecom, and financial services clients.</p><p class="cv-desc ar-only">أبحاث سوق كمية ونوعية في منطقة الشرق الأوسط وشمال أفريقيا — تصميم الاستبيانات وتنسيق العمل الميداني وتحليل البيانات لعملاء في قطاعات السلع الاستهلاكية والاتصالات والخدمات المالية.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/150fKVhUWXSxmImMUzCk-Cdbypuw6e4L9" alt="Point of View"></div></div></div><button type="button" class="cv-more-btn" onclick="toggleCvMore(this)" aria-expanded="false"><span class="cv-more-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span><span class="en-only-inline cv-more-label-en">+2 more</span><span class="ar-only-inline cv-more-label-ar">+2 أخرى</span></button>
@@ -1065,6 +1094,233 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
 </section>
 
 <!-- ===== CASE PAGES (Full-page overlays) ===== -->
+
+<!-- AXIS RESEARCH — Mixed methods (Behance Style) -->
+<div class="case-page" id="detail-axisresearch">
+  <a class="case-page-back" href="#work" role="button" onclick="event.preventDefault();hideDetail('axisresearch')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg><span class="en-only-inline">Back to My Work</span><span class="ar-only-inline">العودة لأعمالي</span></a>
+  <div class="case-hero">
+    <div class="case-hero-gradient qual-2">
+      <img loading="lazy" decoding="async" src="images/axis/research-cover.jpg" alt="Axis personas cover" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;border-radius:0">
+    </div>
+    <div class="case-hero-overlay">
+      <span class="case-type-badge"><span class="en-only-inline">Mixed Methods</span><span class="ar-only-inline">منهجيات متعددة</span></span>
+      <h1 class="en-only">Axis Mobile Wallet — Personas, NPS and Effort Score</h1>
+      <h1 class="ar-only">محفظة Axis الإلكترونية — الشخصيات وNPS ومؤشر الجهد</h1>
+    </div>
+  </div>
+  <div class="case-content">
+
+    <!-- Overview -->
+    <span class="bh-section-label"><span class="en-only-inline">Overview</span><span class="ar-only-inline">نظرة عامة</span></span>
+    <div class="bh-overview-grid">
+      <div class="bh-card bh-card-light">
+        <p class="en-only">Axis is an Egyptian mobile wallet. In the Product Discovery team I built the three instruments the team uses to understand its customers: a persona set drawn from 37 in-depth interviews, a monthly NPS tied to real wallet behaviour, and an effort score (CES) asked inside the app the moment a task ends. Scores and findings are confidential, so this case study shows how the programme works rather than what it found.</p>
+        <p class="ar-only">Axis محفظة إلكترونية مصرية. ضمن فريق استكشاف المنتج (Product Discovery) بنيتُ الأدوات الثلاث التي يعتمد عليها الفريق لفهم العملاء: مجموعة شخصيات مستخلصة من 37 مقابلة معمّقة، وقياسًا شهريًا لمؤشر صافي الترويج (NPS) مرتبطًا بالسلوك الفعلي داخل المحفظة، ومؤشرًا لجهد العميل (CES) يُسأل عنه داخل التطبيق فور انتهاء المهمة. النتائج والأرقام الداخلية سرّية، لذا تعرض هذه الدراسة طريقة عمل البرنامج لا ما توصّل إليه.</p>
+      </div>
+      <div class="bh-meta-stack">
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Role:</strong> Senior UX Researcher, Product Discovery</p><p class="ar-only"><strong>الدور:</strong> باحث أول لتجربة المستخدم، استكشاف المنتج</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Methods:</strong> IDIs, Personas, Journey Mapping, NPS, CES</p><p class="ar-only"><strong>المنهجية:</strong> مقابلات معمّقة، شخصيات المستخدمين، خرائط الرحلة، NPS، CES</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Industry:</strong> Fintech / Mobile Wallet</p><p class="ar-only"><strong>القطاع:</strong> التقنية المالية / المحافظ الإلكترونية</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Tools:</strong> MoEngage, Metabase (SQL), Axis Insights</p><p class="ar-only"><strong>الأدوات:</strong> MoEngage، Metabase (SQL)، Axis Insights</p></div>
+      </div>
+    </div>
+
+    <!-- Problem -->
+    <span class="bh-section-label"><span class="en-only-inline">Problem</span><span class="ar-only-inline">المشكلة</span></span>
+    <div class="bh-card bh-card-light">
+      <p class="en-only">Transaction data showed what customers did, but not who they were or why. A single satisfaction number could not tell a real change from normal month-to-month noise, and it never said which task had worn the customer out. The team needed answers it could trust and repeat to three questions: who is the customer, how do they feel this month, and where does the app make them work too hard?</p>
+      <p class="ar-only">كانت بيانات المعاملات تُظهر ما يفعله العملاء، لا مَن هم ولا لماذا. ورقم الرضا الواحد لا يفرّق بين تغيّر حقيقي وتذبذب شهري عادي، ولا يحدد المهمة التي أرهقت العميل. احتاج الفريق إلى إجابات موثوقة وقابلة للتكرار عن ثلاثة أسئلة: مَن هو العميل؟ كيف يشعر هذا الشهر؟ وأين يُجهده التطبيق؟</p>
+    </div>
+
+    <!-- In Numbers -->
+    <span class="bh-section-label" style="margin-top:24px"><span class="en-only-inline">In Numbers</span><span class="ar-only-inline">بالأرقام</span></span>
+    <div class="bh-stats-grid">
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">37</div>
+        <div class="bh-stat-text en-only">In-depth interviews, each re-read end to end to build the persona set.</div>
+        <div class="bh-stat-text ar-only">مقابلة معمّقة أُعيدت قراءتها كاملة لبناء مجموعة الشخصيات.</div>
+      </div>
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">4</div>
+        <div class="bh-stat-text en-only">Personas defined by how money moves, each with a journey map and a stated confidence level.</div>
+        <div class="bh-stat-text ar-only">شخصيات تُعرَّف بطريقة حركة المال، لكل منها خريطة رحلة ومستوى ثقة معلن.</div>
+      </div>
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">3.5K</div>
+        <div class="bh-stat-text en-only">More than 3,500 NPS answers across three waves, September to November 2026, each joined to wallet behaviour.</div>
+        <div class="bh-stat-text ar-only">أكثر من 3,500 إجابة على استبيان NPS في ثلاث موجات من سبتمبر إلى نوفمبر 2026، كل منها مرتبطة بسلوك صاحبها في المحفظة.</div>
+      </div>
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">60K</div>
+        <div class="bh-stat-text en-only">More than 60,000 effort ratings collected inside the app in the first two weeks, right after money transfers.</div>
+        <div class="bh-stat-text ar-only">أكثر من 60,000 تقييم للجهد جُمعت داخل التطبيق خلال أول أسبوعين، بعد تحويل الأموال مباشرة.</div>
+      </div>
+    </div>
+
+    <!-- Personas -->
+    <span class="bh-section-label"><span class="en-only-inline">Personas</span><span class="ar-only-inline">الشخصيات</span></span>
+    <div class="bh-card bh-card-light">
+      <p class="en-only">I went back through all 37 interviews and rebuilt the personas around how money moves through the wallet, not around job titles or age. The set has four personas: Personal, Merchant, Gig worker and Cash agent. Each card states how many interviews it rests on and how far it can be trusted, follows the journey from getting the wallet to the moment it breaks, and marks the lowest point on the way. The set is also clear about its limits: it is for understanding problems and designing answers, never for sizing a market, and a single interview is kept as a signal, not reported as a finding.</p>
+      <p class="ar-only">عدتُ إلى المقابلات الـ37 كلها وأعدتُ بناء الشخصيات حول طريقة حركة المال داخل المحفظة، لا حول المسمّى الوظيفي أو العمر. تضم المجموعة أربع شخصيات: المستخدم الشخصي، والتاجر، والعامل الحر، ووكيل النقد. توضح كل بطاقة عدد المقابلات التي تستند إليها ومدى الثقة فيها، وتتتبّع الرحلة من الحصول على المحفظة إلى لحظة تعثّرها، وتحدد أدنى نقطة في الطريق. والمجموعة واضحة في حدودها أيضًا: هي لفهم المشكلات وتصميم الحلول، لا لتقدير حجم السوق، والمقابلة الواحدة تُحفظ كإشارة ولا تُعرض كنتيجة.</p>
+    </div>
+    <div class="bh-full-image en-only"><img loading="lazy" decoding="async" src="images/axis/personas-en.jpg" alt="The four Axis personas: Personal, Merchant, Gig worker and Cash agent, with the number of interviews behind each"></div>
+    <div class="bh-full-image ar-only"><img loading="lazy" decoding="async" src="images/axis/personas-ar.jpg" alt="شخصيات Axis الأربع: المستخدم الشخصي والتاجر والعامل الحر ووكيل النقد، مع عدد المقابلات لكل منها"></div>
+
+    <!-- NPS -->
+    <span class="bh-section-label"><span class="en-only-inline">NPS Programme</span><span class="ar-only-inline">برنامج NPS</span></span>
+    <div class="bh-card bh-card-light">
+      <p class="en-only">NPS is the Discovery team's north-star measure. I set the baseline in September 2026 and moved the survey to a monthly rhythm from the fourth quarter. Two questions are asked inside the app through the engagement platform, at no extra cost per wave. Every answer is then joined to that customer's wallet behaviour, one written exclusion rule is applied, and a customer who answered in an earlier wave is not counted again. Each wave is reported with its base size and margin of error, and before any rise or fall is called real it goes through the same checks: is it one bad day, is it a change in who answered, and does it hold when one wave is re-weighted to match the other?</p>
+      <p class="ar-only">مؤشر NPS هو المقياس الرئيسي لفريق الاستكشاف. وضعتُ خط الأساس في سبتمبر 2026 ثم حوّلتُ الاستبيان إلى إيقاع شهري بدءًا من الربع الرابع. يُطرح سؤالان داخل التطبيق عبر منصة التفاعل مع العملاء، دون تكلفة إضافية لكل موجة. ثم تُربط كل إجابة بسلوك صاحبها في المحفظة، وتُطبَّق قاعدة استبعاد واحدة مكتوبة، ولا يُحتسب مرة أخرى مَن أجاب في موجة سابقة. تُعرض كل موجة مع حجم قاعدتها وهامش الخطأ، وقبل اعتبار أي ارتفاع أو انخفاض حقيقيًا يمرّ بالاختبارات نفسها: هل هو يوم سيئ واحد؟ هل تغيّر مَن أجابوا؟ وهل يصمد عند إعادة ترجيح موجة لتطابق تركيبة الأخرى؟</p>
+    </div>
+    <div class="bh-full-image en-only"><img loading="lazy" decoding="async" src="images/axis/nps-method-en.png" alt="How each NPS wave is built in five steps, and how overlapping margins of error decide whether a change is real. Illustrative, scores not shown."></div>
+    <div class="bh-full-image ar-only"><img loading="lazy" decoding="async" src="images/axis/nps-method-ar.png" alt="كيف تُبنى كل موجة NPS في خمس خطوات، وكيف يحدد تداخل هوامش الخطأ إن كان التغيّر حقيقيًا. أشكال توضيحية دون نتائج."></div>
+
+    <!-- CES -->
+    <span class="bh-section-label"><span class="en-only-inline">Effort Score (CES)</span><span class="ar-only-inline">مؤشر الجهد (CES)</span></span>
+    <div class="bh-card bh-card-light">
+      <p class="en-only">NPS says how customers feel about the wallet as a whole, not which task wore them out. I designed an effort survey that appears in the app the moment a money transfer ends: three faces in place of a numbered scale, then a short list of reasons that changes with the answer, and a box for anything else, all in everyday Egyptian Arabic. Repeat submissions from the same person are flagged, so one frustrated customer is not counted many times. It launched on money transfers and is built to extend, with the same design, to bill payment, top-up, vouchers and cash-out.</p>
+      <p class="ar-only">يوضح NPS شعور العملاء تجاه المحفظة ككل، لا المهمة التي أرهقتهم. صممتُ استبيانًا للجهد يظهر داخل التطبيق فور انتهاء تحويل الأموال: ثلاثة وجوه بدل مقياس رقمي، ثم قائمة أسباب قصيرة تتغيّر بحسب الإجابة، وخانة لأي سبب آخر، وكل ذلك بالعامية المصرية. تُعلَّم الإجابات المتكررة من الشخص نفسه حتى لا يُحتسب عميل واحد منزعج مرات عديدة. أُطلق الاستبيان على تحويل الأموال، وهو مصمَّم ليمتد بالتصميم نفسه إلى دفع الفواتير وشحن الرصيد والقسائم والسحب النقدي.</p>
+    </div>
+    <div class="bh-full-image en-only"><img loading="lazy" decoding="async" src="images/axis/ces-survey-en.png" alt="The in-app effort survey: step one asks how easy or hard it was to send money with three faces, step two asks for the reason"></div>
+    <div class="bh-full-image ar-only"><img loading="lazy" decoding="async" src="images/axis/ces-survey-ar.png" alt="استبيان الجهد داخل التطبيق: الخطوة الأولى تسأل عن سهولة تحويل الأموال بثلاثة وجوه، والثانية تسأل عن السبب"></div>
+
+    <!-- What I Learned -->
+    <span class="bh-section-label"><span class="en-only-inline">What I Learned</span><span class="ar-only-inline">ما تعلّمته</span></span>
+    <div class="bh-insights-grid" style="margin-bottom:48px">
+      <div class="bh-insight-card en-only">How money moves separates customers better than who they are. Two people with the same job can use the wallet for different reasons, so each persona is split into modes.</div>
+      <div class="bh-insight-card en-only">What people call themselves and what they do can disagree. Some customers who earn through the wallet describe themselves as personal users, so personas sit beside transaction data and never replace it.</div>
+      <div class="bh-insight-card en-only">How much a customer transacts did not predict how highly they scored the wallet, in three waves running. Behaviour helped explain changes in the score, not its level.</div>
+      <div class="bh-insight-card en-only">The mix of complaints is more reliable than their count. When more unhappy customers choose to leave a comment, raw counts exaggerate the change.</div>
+      <div class="bh-insight-card ar-only">طريقة حركة المال تميّز بين العملاء أفضل من صفاتهم الشخصية. قد يستخدم شخصان من المهنة نفسها المحفظة لأسباب مختلفة، لذلك تنقسم كل شخصية إلى أنماط.</div>
+      <div class="bh-insight-card ar-only">ما يصف به الناس أنفسهم قد يخالف ما يفعلونه. بعض من يكسبون دخلهم عبر المحفظة يصفون أنفسهم بأنهم مستخدمون شخصيون، لذلك تُقرأ الشخصيات إلى جانب بيانات المعاملات ولا تحلّ محلها.</div>
+      <div class="bh-insight-card ar-only">حجم معاملات العميل لم يتنبأ بدرجة تقييمه للمحفظة، في ثلاث موجات متتالية. ساعد السلوك في تفسير تغيّر النتيجة لا مستواها.</div>
+      <div class="bh-insight-card ar-only">تركيبة الشكاوى أوثق من عددها. فحين يزداد عدد غير الراضين الذين يكتبون تعليقًا، تبالغ الأعداد المطلقة في حجم التغيّر.</div>
+    </div>
+
+    <!-- Outcome -->
+    <span class="bh-section-label"><span class="en-only-inline">Outcome</span><span class="ar-only-inline">النتيجة</span></span>
+    <div class="bh-card bh-card-light" style="margin-bottom:24px">
+      <p class="en-only">Axis now has a shared, repeatable way to answer the three questions. Every NPS wave is read by persona, and the waves were reported to leadership and the product teams in a deck that ends with what each team should do. Effort ratings arrive with their reasons, so a team can see which step needs work. Personas, NPS and CES all feed Axis Insights, the research platform I built so that anyone at Axis can read the evidence for themselves.</p>
+      <p class="ar-only">أصبح لدى Axis طريقة مشتركة وقابلة للتكرار للإجابة عن الأسئلة الثلاثة. تُقرأ كل موجة NPS بحسب الشخصيات، وقُدِّمت الموجات للإدارة وفرق المنتج في عرض ينتهي بما ينبغي أن يفعله كل فريق. وتأتي تقييمات الجهد مع أسبابها، فيرى الفريق أي خطوة تحتاج إلى معالجة. وتصبّ الشخصيات وNPS وCES جميعها في Axis Insights، منصة الأبحاث التي بنيتُها ليتمكن أي شخص في Axis من قراءة الأدلة بنفسه.</p>
+    </div>
+    <div style="text-align:center;padding:20px 0"><button type="button" class="case-next-btn" onclick="switchDetail('axisinsights')"><span class="en-only-inline">See the Axis Insights case study &rarr;</span><span class="ar-only-inline">عرض دراسة حالة Axis Insights &larr;</span></button></div>
+
+  </div>
+</div>
+
+<!-- AXIS INSIGHTS — Product build (Behance Style) -->
+<div class="case-page" id="detail-axisinsights">
+  <a class="case-page-back" href="#work" role="button" onclick="event.preventDefault();hideDetail('axisinsights')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg><span class="en-only-inline">Back to My Work</span><span class="ar-only-inline">العودة لأعمالي</span></a>
+  <div class="case-hero">
+    <div class="case-hero-gradient qual-2">
+      <img loading="lazy" decoding="async" src="images/axis/insights-home.png" alt="Axis Insights home screen, shown with sample data" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;border-radius:0">
+    </div>
+    <div class="case-hero-overlay">
+      <span class="case-type-badge"><span class="en-only-inline">Product Build</span><span class="ar-only-inline">بناء منتج</span></span>
+      <h1 class="en-only">Axis Insights — The Research Platform I Built for Axis</h1>
+      <h1 class="ar-only">Axis Insights — منصة الأبحاث التي بنيتُها لـ Axis</h1>
+    </div>
+  </div>
+  <div class="case-content">
+
+    <!-- Overview -->
+    <span class="bh-section-label"><span class="en-only-inline">Overview</span><span class="ar-only-inline">نظرة عامة</span></span>
+    <div class="bh-overview-grid">
+      <div class="bh-card bh-card-light">
+        <p class="en-only">Research at Axis was spread across recordings, spreadsheets and slide decks, and the quickest way to learn what was already known was to ask the researcher. I designed and built Axis Insights, an internal web app where every study, recording, transcript and report is kept, tagged and searchable, and where anyone at Axis can ask a question in plain words and get an answer that rests on what participants actually said. All screens below are shown with sample data.</p>
+        <p class="ar-only">كانت أبحاث Axis موزّعة بين تسجيلات وجداول بيانات وعروض تقديمية، وكانت أسرع طريقة لمعرفة ما نعرفه بالفعل هي سؤال الباحث. صممتُ وبنيتُ Axis Insights، تطبيق ويب داخلي تُحفظ فيه كل دراسة وتسجيل ونص مفرَّغ وتقرير، موسومةً وقابلة للبحث، ويستطيع أي شخص في Axis أن يطرح فيه سؤالًا بكلماته ويحصل على إجابة تستند إلى ما قاله المشاركون فعلًا. جميع الشاشات أدناه معروضة ببيانات تجريبية.</p>
+      </div>
+      <div class="bh-meta-stack">
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Role:</strong> Concept, product design and build</p><p class="ar-only"><strong>الدور:</strong> الفكرة وتصميم المنتج والتطوير</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>How:</strong> Built with AI coding agents</p><p class="ar-only"><strong>طريقة البناء:</strong> بمساعدة وكلاء برمجة بالذكاء الاصطناعي</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Stack:</strong> React, TypeScript, Firebase, Vercel</p><p class="ar-only"><strong>التقنيات:</strong> React، TypeScript، Firebase، Vercel</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Industry:</strong> Fintech / Research Operations</p><p class="ar-only"><strong>القطاع:</strong> التقنية المالية / عمليات البحث</p></div>
+      </div>
+    </div>
+
+    <!-- Problem -->
+    <span class="bh-section-label"><span class="en-only-inline">Problem</span><span class="ar-only-inline">المشكلة</span></span>
+    <div class="bh-card bh-card-light">
+      <p class="en-only">The research could only be reached through the researcher. A product manager who wanted to know what earlier interviews had said had to ask and wait. Participants speak Egyptian Arabic, and their words lose meaning when all that survives is an English summary on a slide. The goal: colleagues find what the research says, and start new studies, without depending on one person being available.</p>
+      <p class="ar-only">لم يكن الوصول إلى الأبحاث ممكنًا إلا عبر الباحث. مدير المنتج الذي يريد معرفة ما قالته مقابلات سابقة كان عليه أن يسأل وينتظر. والمشاركون يتحدثون بالعامية المصرية، وكلماتهم تفقد معناها إن لم يبقَ منها سوى ملخص إنجليزي على شريحة عرض. الهدف: أن يجد الزملاء ما تقوله الأبحاث، وأن يبدؤوا دراسات جديدة، دون الاعتماد على وجود شخص واحد.</p>
+    </div>
+
+    <!-- In Numbers -->
+    <span class="bh-section-label" style="margin-top:24px"><span class="en-only-inline">In Numbers</span><span class="ar-only-inline">بالأرقام</span></span>
+    <div class="bh-stats-grid">
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">12</div>
+        <div class="bh-stat-text en-only">Weeks from the first line of code to today's platform, September to December 2026.</div>
+        <div class="bh-stat-text ar-only">أسبوعًا من أول سطر برمجي إلى المنصة الحالية، من سبتمبر إلى ديسمبر 2026.</div>
+      </div>
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">180+</div>
+        <div class="bh-stat-text en-only">Recorded conversations with customers, transcribed and searchable by what was said.</div>
+        <div class="bh-stat-text ar-only">محادثة مسجّلة مع العملاء، مفرَّغة نصيًا وقابلة للبحث بما قيل فيها.</div>
+      </div>
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">6</div>
+        <div class="bh-stat-text en-only">Report types, from usability and survey reports to NPS, CES and personas, each one downloadable as a PDF.</div>
+        <div class="bh-stat-text ar-only">أنواع من التقارير، من قابلية الاستخدام والاستبيانات إلى NPS وCES والشخصيات، وكل منها قابل للتنزيل بصيغة PDF.</div>
+      </div>
+      <div class="bh-stat-card">
+        <div class="bh-stat-num">7</div>
+        <div class="bh-stat-text en-only">Product areas, each with its own page of findings and the studies behind them.</div>
+        <div class="bh-stat-text ar-only">مجالات منتج، لكل منها صفحة بنتائجه والدراسات التي تستند إليها.</div>
+      </div>
+    </div>
+
+    <!-- What It Does -->
+    <span class="bh-section-label"><span class="en-only-inline">What It Does</span><span class="ar-only-inline">ماذا تفعل المنصة</span></span>
+    <div class="bh-card-grid" style="margin-bottom:24px">
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Studies.</strong> Each study keeps its plan, recordings, transcripts and reports together. Arabic recordings are transcribed inside the tool.</p><p class="ar-only"><strong>الدراسات.</strong> تحتفظ كل دراسة بخطتها وتسجيلاتها ونصوصها المفرَّغة وتقاريرها في مكان واحد، وتُفرَّغ التسجيلات العربية داخل الأداة.</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Voice of Consumer.</strong> What customers say in their own words, grouped by theme, by product and by month.</p><p class="ar-only"><strong>صوت العميل.</strong> ما يقوله العملاء بكلماتهم، مصنّفًا بحسب الموضوع والمنتج والشهر.</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Reports.</strong> Executive, usability, survey, NPS, CES and persona reports. A published report also appears on its product's page.</p><p class="ar-only"><strong>التقارير.</strong> تقارير تنفيذية وتقارير لقابلية الاستخدام والاستبيانات وNPS وCES والشخصيات. والتقرير المنشور يظهر أيضًا في صفحة منتجه.</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Ask Axis.</strong> Ask a question in plain words and get a short answer with the findings and the quotes it rests on.</p><p class="ar-only"><strong>Ask Axis.</strong> اطرح سؤالًا بكلماتك واحصل على إجابة قصيرة مع النتائج والاقتباسات التي تستند إليها.</p></div>
+    </div>
+    <div class="bh-full-image" style="position:relative">
+      <img loading="lazy" decoding="async" src="images/axis/insights-home.png" alt="Axis Insights home: search, research at a glance, recent studies and what people raise most. Sample data.">
+      <span class="case-visual-label"><span class="en-only-inline">Home — sample data</span><span class="ar-only-inline">الصفحة الرئيسية — بيانات تجريبية</span></span>
+    </div>
+    <div class="bh-full-image" style="position:relative">
+      <img loading="lazy" decoding="async" src="images/axis/insights-study.png" alt="A study page in Axis Insights: source files with transcripts on the left, reports on the right. Sample data.">
+      <span class="case-visual-label"><span class="en-only-inline">A study: files and reports — sample data</span><span class="ar-only-inline">صفحة دراسة: الملفات والتقارير — بيانات تجريبية</span></span>
+    </div>
+    <div class="bh-full-image" style="position:relative">
+      <img loading="lazy" decoding="async" src="images/axis/insights-ask.png" alt="Ask Axis answering a question with ranked findings and a participant quote in Arabic. Sample data.">
+      <span class="case-visual-label"><span class="en-only-inline">Ask Axis — sample data</span><span class="ar-only-inline">Ask Axis — بيانات تجريبية</span></span>
+    </div>
+
+    <!-- Design Decisions -->
+    <span class="bh-section-label"><span class="en-only-inline">Design Decisions</span><span class="ar-only-inline">قرارات التصميم</span></span>
+    <div class="bh-insights-grid" style="margin-bottom:48px">
+      <div class="bh-insight-card en-only">An answer must be useful with no AI at all. Numbers are counted by code; the AI summary is an extra layer on top, and when it fails it fails quietly.</div>
+      <div class="bh-insight-card en-only">Say &ldquo;no data&rdquo; first. When the research cannot answer, the tool says so up front, shows the closest thing it has, and offers to plan a study.</div>
+      <div class="bh-insight-card en-only">Participant privacy is a build rule, not a policy page. Names stay out of anything a browser can download, and copied or exported answers never name a participant.</div>
+      <div class="bh-insight-card en-only">The Arabic quote is the record. A translation may sit beside it, but never takes its place.</div>
+      <div class="bh-insight-card ar-only">يجب أن تكون الإجابة مفيدة حتى بلا ذكاء اصطناعي. الأرقام تُحسب بالكود، وملخص الذكاء الاصطناعي طبقة إضافية فوقها، وإن تعطّل فبهدوء.</div>
+      <div class="bh-insight-card ar-only">قل «لا توجد بيانات» أولًا. حين لا تملك الأبحاث إجابة، تقول الأداة ذلك صراحة، ثم تعرض أقرب ما لديها، وتقترح التخطيط لدراسة.</div>
+      <div class="bh-insight-card ar-only">خصوصية المشاركين قاعدة في البناء لا صفحة سياسات. الأسماء لا تدخل في أي شيء يستطيع المتصفح تنزيله، والإجابات المنسوخة أو المصدَّرة لا تذكر اسم أي مشارك.</div>
+      <div class="bh-insight-card ar-only">الاقتباس العربي هو الأصل. قد تُعرض الترجمة إلى جانبه، لكنها لا تحلّ محلّه.</div>
+    </div>
+
+    <!-- How I Built It -->
+    <span class="bh-section-label"><span class="en-only-inline">How I Built It</span><span class="ar-only-inline">كيف بنيتُها</span></span>
+    <div class="bh-card bh-card-light" style="margin-bottom:48px">
+      <p class="en-only">I worked as product owner, designer and developer at once. I wrote the rules the product had to keep and built it with AI coding agents. Nothing goes live without an explicit release decision, automated checks guard the behaviours that broke before, and every report type has to prove that its PDF actually opens.</p>
+      <p class="ar-only">عملتُ مالكًا للمنتج ومصممًا ومطوّرًا في آن واحد. كتبتُ القواعد التي يجب أن يلتزم بها المنتج، وبنيتُه بمساعدة وكلاء برمجة بالذكاء الاصطناعي. لا شيء يُنشر دون قرار إصدار صريح، وتحرس الاختبارات الآلية السلوكيات التي تعطّلت من قبل، وعلى كل نوع تقرير أن يثبت أن ملف PDF الخاص به يُفتح فعلًا.</p>
+    </div>
+
+    <!-- Outcome -->
+    <span class="bh-section-label"><span class="en-only-inline">Outcome</span><span class="ar-only-inline">النتيجة</span></span>
+    <div class="bh-card bh-card-light" style="margin-bottom:24px">
+      <p class="en-only">Axis Insights is live and open to everyone at Axis. Studies, the persona set and the NPS and CES reports now sit in one place, and a colleague can find what the research says, with the quotes behind it, without waiting for a researcher. When the research has no answer, the same tool helps them plan the study that would find one.</p>
+      <p class="ar-only">Axis Insights يعمل الآن وهو متاح لكل من في Axis. الدراسات ومجموعة الشخصيات وتقارير NPS وCES صارت في مكان واحد، ويستطيع أي زميل أن يجد ما تقوله الأبحاث مع الاقتباسات التي تسندها دون انتظار باحث. وحين لا تملك الأبحاث إجابة، تساعده الأداة نفسها على التخطيط للدراسة التي تجيب.</p>
+    </div>
+    <div style="text-align:center;padding:20px 0"><button type="button" class="case-next-btn" onclick="switchDetail('axisresearch')"><span class="en-only-inline">See the Axis research programme &rarr;</span><span class="ar-only-inline">عرض برنامج أبحاث Axis &larr;</span></button></div>
+
+  </div>
+</div>
 
 <!-- SHUKRAN — Qualitative -->
 <div class="case-page" id="detail-shukran">
@@ -1733,7 +1989,7 @@ function filterCases(type) {
   document.querySelectorAll('.work-tab').forEach(t => t.classList.remove('active'));
   event.target.classList.add('active');
   document.querySelectorAll('.case-card').forEach(card => {
-    if (type === 'all' || card.dataset.type === type) {
+    if (type === 'all' || card.dataset.type.split(' ').includes(type)) {
       card.style.display = 'block';
       setTimeout(() => card.style.opacity = '1', 10);
     } else {
@@ -1764,6 +2020,11 @@ function showDetail(id) {
   try { history.pushState({ caseId: id }, '', '#case-' + id); } catch (e) {}
 }
 
+// Jump from one open case to another without adding a history step, so Back and Escape still return to the work list.
+function switchDetail(id) {
+  if (!openDetailPage(id)) return;
+  try { history.replaceState(history.state, '', '#case-' + id); } catch (e) {}
+}
 function hideDetail(id) {
   if (history.state && history.state.caseId) { history.back(); return; }
   closeAllDetails();
