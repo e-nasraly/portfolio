@@ -271,6 +271,7 @@ section { padding: var(--section-gap) 60px; }
 @keyframes backBtnPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.25); } 50% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } }
 .case-page-back svg { width: 16px; height: 16px; }
 html[dir="rtl"] .case-page-back { left: auto; right: 24px; }
+html[dir="rtl"] .case-page-back svg { transform: scaleX(-1); }
 
 /* Hero cover */
 .case-hero { width: 100%; height: 560px; position: relative; overflow: hidden; }
@@ -597,7 +598,8 @@ html[dir="rtl"] .hero-float-tag.ft-3 { right: auto; left: -24px; }
 html[dir="rtl"] .hero-float-tag.ft-4 { left: auto; right: -20px; }
 html[dir="rtl"] .hero-float-tag.ft-5 { right: auto; left: -18px; }
 html[dir="rtl"] .cv-grid { direction: rtl; }
-html[dir="rtl"] .marquee-track { animation-direction: reverse; }
+html[dir="rtl"] .marquee-track { animation-name: marquee-scroll-rtl; }
+@keyframes marquee-scroll-rtl { 0% { transform: translateX(0); } 100% { transform: translateX(50%); } }
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
@@ -730,11 +732,11 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
   <div class="hero-bigname ar-only" aria-hidden="true"><span>عماد</span><span>نصر</span></div>
   <div class="hero-inner">
     <div class="hero-content">
-      <span class="hero-label"><span class="dot"></span><span class="en-only-inline">User Research, Insights & Market Intelligence &bull; Cairo, Egypt</span><span class="ar-only-inline">باحث المستخدم، الرؤى وذكاء السوق &bull; القاهرة، مصر</span></span>
+      <span class="hero-label"><span class="dot"></span><span class="en-only-inline">User Research, Insights & Market Intelligence &bull; Cairo, Egypt</span><span class="ar-only-inline">أبحاث المستخدم والرؤى وذكاء السوق &bull; القاهرة، مصر</span></span>
       <h1 class="en-only">Turning complex data into <em>meaningful</em> experiences.</h1>
-      <h1 class="ar-only">تحويل البيانات المعقدة إلى تجارب <em>ذات معنى</em>.</h1>
+      <h1 class="ar-only">أحوّل البيانات المعقّدة إلى تجارب <em>ذات معنى</em>.</h1>
       <p class="hero-desc en-only">User Research, Insights & Market Intelligence professional with a statistical backbone. I specialize in translating research findings and complex data into actionable insights that help brands tell their story.</p>
-      <p class="hero-desc ar-only">قائد أبحاث ورؤى تجربة المستخدم بخلفية إحصائية. أتخصص في ترجمة نتائج البحث والبيانات المعقدة إلى رؤى عملية تساعد العلامات التجارية على سرد قصتها.</p>
+      <p class="hero-desc ar-only">متخصص في أبحاث المستخدم والرؤى وذكاء السوق، بخلفية إحصائية متينة. أترجم نتائج الأبحاث والبيانات المعقدة إلى رؤى عملية تساعد العلامات التجارية على رواية قصتها.</p>
       <div class="hero-actions">
         <a href="#work" class="btn-primary"><span class="en-only-inline">My Work &rarr;</span><span class="ar-only-inline">أعمالي &larr;</span></a>
         <a class="btn-ghost" onclick="openTalkModal()" style="cursor:pointer"><span class="en-only-inline">Let's Talk &darr;</span><span class="ar-only-inline">لنتحدث &darr;</span></a>
@@ -754,7 +756,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
             <span class="tt-item"><span class="tt-dot" style="background:#E8453C"></span>كورالي AI — قائد تجربة المستخدم</span>
             <span class="tt-item"><span class="tt-dot" style="background:#E8453C"></span>بروبرتي فايندر — استراتيجي</span>
             <span class="tt-item"><span class="tt-dot" style="background:#CF0A2C"></span>هواوي — محلل أول</span>
-            <span class="tt-item"><span class="tt-dot" style="background:#FF6600"></span>ماكساب / أدوار في وكالات</span>
+            <span class="tt-item"><span class="tt-dot" style="background:#FF6600"></span>ماكساب / وكالات أبحاث</span>
           </div>
         </div>
         <div class="hero-stat">
@@ -771,7 +773,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
             <span class="tt-item"><span class="tt-dot" style="background:#FF0000"></span>🇦🇪 الإمارات</span>
             <span class="tt-item"><span class="tt-dot" style="background:#006C35"></span>🇸🇦 السعودية</span>
             <span class="tt-item"><span class="tt-dot" style="background:#C09300"></span>🇪🇬 مصر</span>
-            <span class="tt-item"><span class="tt-dot" style="background:#3C3B6E"></span>🇺🇸 أمريكا</span>
+            <span class="tt-item"><span class="tt-dot" style="background:#3C3B6E"></span>🇺🇸 الولايات المتحدة</span>
           </div>
         </div>
         <div class="hero-stat">
@@ -800,7 +802,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
           </div>
         </div>
         <div class="hero-stat">
-          <div class="val">2</div><div class="lbl en-only">Degrees</div><div class="lbl ar-only">شهادات</div>
+          <div class="val">2</div><div class="lbl en-only">Degrees</div><div class="lbl ar-only">مؤهلات علمية</div>
           <div class="stat-tooltip en-only">
             <span class="tt-title">Education</span>
             <span class="tt-item"><span class="tt-dot" style="background:var(--secondary)"></span>MBA — AAST Business School</span>
@@ -808,7 +810,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
           </div>
           <div class="stat-tooltip ar-only">
             <span class="tt-title">التعليم</span>
-            <span class="tt-item"><span class="tt-dot" style="background:var(--secondary)"></span>ماجستير — AAST</span>
+            <span class="tt-item"><span class="tt-dot" style="background:var(--secondary)"></span>ماجستير إدارة الأعمال — AAST</span>
             <span class="tt-item"><span class="tt-dot" style="background:var(--accent)"></span>بكالوريوس إحصاء — جامعة القاهرة</span>
           </div>
         </div>
@@ -818,7 +820,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="hero-portrait">
         <img src="https://lh3.googleusercontent.com/d/1GNcwy4UhlB-Q2ek_uBl_vuo8AWMT1yxY" alt="Emad Nasr" style="width:100%;height:100%;object-fit:cover;display:block;transform:scaleX(-1)">
         <div class="portrait-watermark en-only" style="z-index:5">Emad Nasr<small>User Research & Market Intelligence</small></div>
-        <div class="portrait-watermark ar-only" style="z-index:5">عماد نصر<small>قائد أبحاث ورؤى تجربة المستخدم</small></div>
+        <div class="portrait-watermark ar-only" style="z-index:5">عماد نصر<small>أبحاث المستخدم وذكاء السوق</small></div>
       </div>
       <div class="hero-float-tags">
         <span class="hero-float-tag ft-1"><svg viewBox="0 0 24 24" fill="none" stroke="#E8453C" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span class="en-only-inline">User Research</span><span class="ar-only-inline">أبحاث المستخدم</span></span>
@@ -831,7 +833,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
 
 <!-- BRANDS MARQUEE — above About -->
 <div class="brands-marquee-section">
-  <div class="brands-marquee-label"><span class="en-only-inline">Brands I've helped grow through research</span><span class="ar-only-inline">علامات تجارية ساعدت في نموها من خلال البحث</span></div>
+  <div class="brands-marquee-label"><span class="en-only-inline">Brands I've helped grow through research</span><span class="ar-only-inline">علامات تجارية أسهمت أبحاثي في نموّها</span></div>
   <div class="marquee-wrapper">
     <div class="marquee-track" id="marqueeTrack">
       <div class="brand-chip"><img decoding="async" class="brand-logo" src="https://lh3.googleusercontent.com/d/1Lz201Bjpt7UOmpFpLRRRLaPoyaQekbjN" alt="Coraly AI"><span class="brand-name">Coraly AI</span></div>
@@ -879,25 +881,25 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
           <div class="step-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></div>
           <h5 class="en-only">Frame</h5><h5 class="ar-only">تأطير</h5>
           <p class="en-only">Define the right question. Align stakeholders before touching data.</p>
-          <p class="ar-only">تحديد السؤال الصحيح. مواءمة أصحاب المصلحة قبل لمس البيانات.</p>
+          <p class="ar-only">تحديد السؤال الصحيح، وتوحيد رؤية أصحاب المصلحة قبل الاقتراب من البيانات.</p>
         </div>
         <div class="approach-step" data-step="1">
           <div class="step-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
           <h5 class="en-only">Explore</h5><h5 class="ar-only">استكشاف</h5>
           <p class="en-only">Go deep with users. Field visits, interviews, surveys — fit the method to the problem.</p>
-          <p class="ar-only">الغوص مع المستخدمين. زيارات ميدانية، مقابلات، استبيانات.</p>
+          <p class="ar-only">التعمّق في عالم المستخدمين: زيارات ميدانية، مقابلات، استبيانات — والمنهج يُختار بحسب المشكلة.</p>
         </div>
         <div class="approach-step" data-step="2">
           <div class="step-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
-          <h5 class="en-only">Synthesize</h5><h5 class="ar-only">تركيب</h5>
+          <h5 class="en-only">Synthesize</h5><h5 class="ar-only">استخلاص</h5>
           <p class="en-only">Turn noise into narrative. Pattern recognition, statistical rigor, clear data storytelling.</p>
-          <p class="ar-only">تحويل الضوضاء إلى سردية. الدقة الإحصائية وسرد البيانات بوضوح.</p>
+          <p class="ar-only">تحويل ضجيج البيانات إلى قصة واضحة: رصد الأنماط، دقة إحصائية، وسرد مقنع للبيانات.</p>
         </div>
         <div class="approach-step own-step" data-step="3">
           <div class="step-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
-          <h5 class="en-only">Own the Outcome</h5><h5 class="ar-only">امتلك النتيجة</h5>
+          <h5 class="en-only">Own the Outcome</h5><h5 class="ar-only">تبنّي النتائج</h5>
           <p class="en-only">Champion findings into product decisions and measurable change.</p>
-          <p class="ar-only">حوّل النتائج إلى قرارات منتج وتغيير قابل للقياس.</p>
+          <p class="ar-only">الدفع بالنتائج حتى تصبح قرارات منتج وتغييرًا قابلًا للقياس.</p>
           <span class="own-badge en-only-inline">Where most stop, I start</span><span class="own-badge ar-only-inline">حيث يتوقف الآخرون، أبدأ أنا</span>
         </div>
       </div>
@@ -911,13 +913,13 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
           <span class="market-tag"><img loading="lazy" decoding="async" class="flag-img" src="https://flagcdn.com/w40/ae.png" alt="UAE"> <span class="en-only-inline">UAE</span><span class="ar-only-inline">الإمارات</span></span>
           <span class="market-tag"><img loading="lazy" decoding="async" class="flag-img" src="https://flagcdn.com/w40/sa.png" alt="KSA"> <span class="en-only-inline">Saudi Arabia</span><span class="ar-only-inline">السعودية</span></span>
           <span class="market-tag"><img loading="lazy" decoding="async" class="flag-img" src="https://flagcdn.com/w40/eg.png" alt="Egypt"> <span class="en-only-inline">Egypt</span><span class="ar-only-inline">مصر</span></span>
-          <span class="market-tag"><img loading="lazy" decoding="async" class="flag-img" src="https://flagcdn.com/w40/us.png" alt="USA"> <span class="en-only-inline">USA</span><span class="ar-only-inline">أمريكا</span></span>
+          <span class="market-tag"><img loading="lazy" decoding="async" class="flag-img" src="https://flagcdn.com/w40/us.png" alt="USA"> <span class="en-only-inline">USA</span><span class="ar-only-inline">الولايات المتحدة</span></span>
         </div>
         <div class="info-card-sub">
           <h4><span class="en-only-inline">Languages</span><span class="ar-only-inline">اللغات</span></h4>
           <div class="languages-row">
             <div class="lang-card"><div><span style="font-size:1.5rem;font-weight:700;color:var(--accent);margin-bottom:4px;display:block;font-family:serif">ض</span><div class="lang-name en-only">Arabic</div><div class="lang-name ar-only">العربية</div><div class="lang-level en-only">Native</div><div class="lang-level ar-only">اللغة الأم</div><div class="lang-dots"><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span></div></div></div>
-            <div class="lang-card"><div><span style="font-size:1.2rem;font-weight:700;color:var(--secondary);margin-bottom:4px;display:block;letter-spacing:1px">ABC</span><div class="lang-name en-only">English</div><div class="lang-name ar-only">الإنجليزية</div><div class="lang-level en-only">Fluent</div><div class="lang-level ar-only">طلاقة</div><div class="lang-dots"><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span></div></div></div>
+            <div class="lang-card"><div><span style="font-size:1.2rem;font-weight:700;color:var(--secondary);margin-bottom:4px;display:block;letter-spacing:1px">ABC</span><div class="lang-name en-only">English</div><div class="lang-name ar-only">الإنجليزية</div><div class="lang-level en-only">Fluent</div><div class="lang-level ar-only">بطلاقة</div><div class="lang-dots"><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span><span class="lang-dot filled"></span></div></div></div>
           </div>
         </div>
       </div>
@@ -929,9 +931,9 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
           <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span class="en-only-inline">In-depth Interviews</span><span class="ar-only-inline">مقابلات معمقة</span></span>
           <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="en-only-inline">Usability Testing</span><span class="ar-only-inline">اختبار قابلية الاستخدام</span></span>
           <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span><span class="en-only-inline">Field Research</span><span class="ar-only-inline">بحث ميداني</span></span>
-          <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></span><span class="en-only-inline">NPS & CSAT</span><span class="ar-only-inline">NPS & CSAT</span></span>
+          <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></span><span class="en-only-inline">NPS & CSAT</span><span class="ar-only-inline">NPS وCSAT</span></span>
           <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="en-only-inline">VoC Programs</span><span class="ar-only-inline">برامج صوت العميل</span></span>
-          <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><span class="en-only-inline">Journey Mapping</span><span class="ar-only-inline">خرائط الرحلة</span></span>
+          <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><span class="en-only-inline">Journey Mapping</span><span class="ar-only-inline">خرائط رحلة العميل</span></span>
           <span class="toolkit-pill"><span class="tk-icon tk-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg></span><span class="en-only-inline">Personas</span><span class="ar-only-inline">شخصيات المستخدم</span></span>
           <!-- Tools & Platforms -->
           <span class="toolkit-pill"><span class="tk-icon tk-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>Qualtrics</span>
@@ -942,7 +944,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
           <span class="toolkit-pill"><span class="tk-icon tk-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>Hotjar</span>
           <span class="toolkit-pill"><span class="tk-icon tk-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5 12.5a7 7 0 0 1-10 0c0-2 3.33-3.1 5-3.1s5 1.1 5 3.1z"/></svg></span>Claude AI</span>
           <!-- Delivery & Communication -->
-          <span class="toolkit-pill"><span class="tk-icon tk-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span class="en-only-inline">Storytelling</span><span class="ar-only-inline">سرد القصص</span></span>
+          <span class="toolkit-pill"><span class="tk-icon tk-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span class="en-only-inline">Storytelling</span><span class="ar-only-inline">الالسرد القصصي للبياناتي</span></span>
         </div>
       </div>
     </div>
@@ -957,15 +959,15 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <h2 class="section-title en-only">Research Services</h2>
       <h2 class="section-title ar-only">خدمات البحث</h2>
       <p class="section-subtitle en-only">End-to-end UX research capabilities tailored to MENA markets.</p>
-      <p class="section-subtitle ar-only">قدرات بحثية شاملة في تجربة المستخدم مصممة لأسواق الشرق الأوسط.</p>
+      <p class="section-subtitle ar-only">خدمات بحثية متكاملة في تجربة المستخدم، مصمّمة لأسواق الشرق الأوسط وشمال أفريقيا.</p>
     </div>
     <div class="services-grid" id="servicesGrid">
-      <div class="service-card"><div class="service-icon si-red"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h4 class="en-only">Qualitative Research</h4><h4 class="ar-only">البحث النوعي</h4><p class="en-only">In-depth interviews, usability testing, focus groups, and contextual inquiry across Arabic and English users.</p><p class="ar-only">مقابلات معمّقة، اختبارات قابلية الاستخدام، مجموعات تركيز، واستقصاء سياقي.</p></div>
-      <div class="service-card"><div class="service-icon si-purple"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div><h4 class="en-only">Quantitative Analysis</h4><h4 class="ar-only">التحليل الكمي</h4><p class="en-only">Survey design, NPS/CSAT benchmarking, statistical modeling, and large-scale data analysis.</p><p class="ar-only">تصميم استبيانات، قياس NPS/CSAT، نمذجة إحصائية، وتحليل بيانات واسع.</p></div>
-      <div class="service-card"><div class="service-icon si-red"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="24" height="24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><h4 class="en-only">Market & Competitor Research</h4><h4 class="ar-only">أبحاث السوق والمنافسين</h4><p class="en-only">Competitive benchmarking, market landscape analysis, and trend identification across MENA.</p><p class="ar-only">مقارنة تنافسية، تحليل المشهد السوقي، وتحديد الاتجاهات.</p></div>
-      <div class="service-card"><div class="service-icon si-purple"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><h4 class="en-only">Survey Design</h4><h4 class="ar-only">تصميم الاستبيانات</h4><p class="en-only">Questionnaire programming, bilingual instruments, NPS tracking, and satisfaction frameworks.</p><p class="ar-only">برمجة الاستبيانات، أدوات ثنائية اللغة، تتبع NPS، وأطر رضا العملاء.</p></div>
-      <div class="service-card"><div class="service-icon si-red"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="24" height="24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h4 class="en-only">Data Storytelling</h4><h4 class="ar-only">سرد القصص</h4><p class="en-only">Transforming complex findings into clear, actionable insights and stakeholder-ready presentations.</p><p class="ar-only">تحويل نتائج البحث المعقدة إلى رؤى واضحة وعروض جاهزة لأصحاب المصلحة.</p></div>
-      <div class="service-card"><div class="service-icon si-purple"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div><h4 class="en-only">Voice of Customer (VoC)</h4><h4 class="ar-only">صوت العميل (VoC)</h4><p class="en-only">NPS, CSAT, and CES programs that capture customer sentiment and drive continuous improvement.</p><p class="ar-only">برامج NPS وCSAT وCES لرصد رضا العملاء ودفع التحسين المستمر.</p></div>
+      <div class="service-card"><div class="service-icon si-red"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h4 class="en-only">Qualitative Research</h4><h4 class="ar-only">البحث النوعي</h4><p class="en-only">In-depth interviews, usability testing, focus groups, and contextual inquiry across Arabic and English users.</p><p class="ar-only">مقابلات معمّقة، اختبارات قابلية الاستخدام، مجموعات نقاش مركّزة، واستقصاء سياقي مع مستخدمين بالعربية والإنجليزية.</p></div>
+      <div class="service-card"><div class="service-icon si-purple"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div><h4 class="en-only">Quantitative Analysis</h4><h4 class="ar-only">التحليل الكمي</h4><p class="en-only">Survey design, NPS/CSAT benchmarking, statistical modeling, and large-scale data analysis.</p><p class="ar-only">تصميم الاستبيانات، قياس NPS وCSAT ومقارنتهما مرجعيًا، النمذجة الإحصائية، وتحليل البيانات واسع النطاق.</p></div>
+      <div class="service-card"><div class="service-icon si-red"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="24" height="24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><h4 class="en-only">Market & Competitor Research</h4><h4 class="ar-only">أبحاث السوق والمنافسين</h4><p class="en-only">Competitive benchmarking, market landscape analysis, and trend identification across MENA.</p><p class="ar-only">مقارنات مرجعية مع المنافسين، تحليل خريطة السوق، ورصد الاتجاهات في أسواق الشرق الأوسط وشمال أفريقيا.</p></div>
+      <div class="service-card"><div class="service-icon si-purple"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><h4 class="en-only">Survey Design</h4><h4 class="ar-only">تصميم الاستبيانات</h4><p class="en-only">Questionnaire programming, bilingual instruments, NPS tracking, and satisfaction frameworks.</p><p class="ar-only">برمجة الاستبيانات، استمارات ثنائية اللغة، متابعة NPS، وأطر قياس رضا العملاء.</p></div>
+      <div class="service-card"><div class="service-icon si-red"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="24" height="24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h4 class="en-only">Data Storytelling</h4><h4 class="ar-only">سرد القصص</h4><p class="en-only">Transforming complex findings into clear, actionable insights and stakeholder-ready presentations.</p><p class="ar-only">تحويل النتائج المعقدة إلى رؤى واضحة قابلة للتنفيذ وعروض تقديمية جاهزة لأصحاب القرار.</p></div>
+      <div class="service-card"><div class="service-icon si-purple"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="24" height="24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div><h4 class="en-only">Voice of Customer (VoC)</h4><h4 class="ar-only">صوت العميل (VoC)</h4><p class="en-only">NPS, CSAT, and CES programs that capture customer sentiment and drive continuous improvement.</p><p class="ar-only">برامج NPS وCSAT وCES ترصد انطباعات العملاء وتقود التحسين المستمر.</p></div>
     </div>
   </div>
 </section>
@@ -978,7 +980,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <h2 class="section-title en-only">My Work</h2>
       <h2 class="section-title ar-only">أعمالي</h2>
       <p class="section-subtitle en-only">A selection of qualitative and quantitative research projects across industries and markets.</p>
-      <p class="section-subtitle ar-only">مجموعة من مشاريع البحث النوعي والكمي عبر صناعات وأسواق متعددة.</p>
+      <p class="section-subtitle ar-only">مختارات من مشاريع البحث النوعي والكمي في قطاعات وأسواق متعددة.</p>
     </div>
     <div class="work-tabs reveal">
       <button class="work-tab active" onclick="filterCases('all')"><span class="en-only-inline">All Projects</span><span class="ar-only-inline">جميع المشاريع</span></button>
@@ -986,10 +988,10 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <button class="work-tab" onclick="filterCases('quantitative')"><span class="en-only-inline">Quantitative</span><span class="ar-only-inline">كمي</span></button>
     </div>
     <div class="cases-grid" id="casesGrid">
-      <div class="case-card" data-type="qualitative" onclick="showDetail('shukran')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FawsjmE4BbUBt2jPJJEVODqE6AA4Qsr-" alt="Shukran" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Qualitative</span><span class="case-tag ar-only-inline">نوعي</span><span class="case-tag en-only-inline">Field Research</span><span class="case-tag ar-only-inline">بحث ميداني</span><span class="case-tag en-only-inline">User Journeys</span><span class="case-tag ar-only-inline">رحلات المستخدم</span><span class="case-tag en-only-inline">Onboarding</span><span class="case-tag ar-only-inline">تأهيل</span></div><h3 class="en-only">Retail Loyalty E-Wallet</h3><h3 class="ar-only">محفظة ولاء التجزئة الإلكترونية</h3><p class="en-only">Bridging the 23% adoption gap by redesigning the onboarding for the GCC market.</p><p class="ar-only">سد فجوة التبني بنسبة 23% من خلال إعادة تصميم تجربة التسجيل لسوق الخليج.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">Retail Conglomerate</span><span class="ar-only-inline">مجموعة تجزئة</span></strong><span class="en-only-inline">GCC Market</span><span class="ar-only-inline">سوق الخليج</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Methods</span><span class="ar-only-inline">المنهجية</span></strong><span class="en-only-inline">Field Visits, IDIs</span><span class="ar-only-inline">زيارات ميدانية، مقابلات</span></div></div></div></div>
-      <div class="case-card" data-type="qualitative" onclick="showDetail('coraly')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1RZapY97PX8lXfawST-TCiw-ti0DI2btu" alt="Coraly"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Qualitative</span><span class="case-tag ar-only-inline">نوعي</span><span class="case-tag en-only-inline">AI Product</span><span class="case-tag ar-only-inline">منتج AI</span></div><h3 class="en-only">AI Real Estate CRM — Listing Flow</h3><h3 class="ar-only">نظام CRM عقاري ذكي — تدفق الإعلانات</h3><p class="en-only">Revamping listing creation to cut a 45% drop-off and boost AI feature adoption.</p><p class="ar-only">إعادة تصميم تجربة إنشاء الإعلانات لتقليل معدل الانسحاب 45%.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">AI Startup</span><span class="ar-only-inline">شركة ناشئة AI</span></strong>Real Estate CRM</div><div class="case-meta-item"><strong><span class="en-only-inline">Sample</span><span class="ar-only-inline">العينة</span></strong>10 IDIs + 90 Users</div></div></div></div>
-      <div class="case-card" data-type="quantitative" onclick="showDetail('propertyfinder')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1OpOmyPiaWlsP_cfSunftLQYaSj9JHGif" alt="Property Finder" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag purple en-only-inline">Quantitative</span><span class="case-tag purple ar-only-inline">كمي</span><span class="case-tag purple">NPS</span></div><h3 class="en-only">Leading Proptech Portal — NPS Program</h3><h3 class="ar-only">بوابة عقارية رائدة — برنامج NPS</h3><p class="en-only">Establishing the first-ever NPS framework for the leading property portal in MENA.</p><p class="ar-only">إنشاء أول إطار NPS لأكبر بوابة عقارية في الشرق الأوسط.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">Proptech Leader</span><span class="ar-only-inline">رائد تكنولوجيا عقارية</span></strong>UAE</div><div class="case-meta-item"><strong><span class="en-only-inline">Methods</span><span class="ar-only-inline">المنهجية</span></strong><span class="en-only-inline">NPS Survey Design</span><span class="ar-only-inline">تصميم استبيان NPS</span></div></div></div></div>
-      <div class="case-card" data-type="quantitative" onclick="showDetail('mars')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1-k2ig7FeWI6u4rp3itP13TkYgKUiciQ6" alt="Mars Store Audit" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag purple en-only-inline">Quantitative</span><span class="case-tag purple ar-only-inline">كمي</span><span class="case-tag purple en-only-inline">Store Audit</span><span class="case-tag purple ar-only-inline">تدقيق متاجر</span><span class="case-tag purple">ND/SOA</span></div><h3 class="en-only">Global FMCG — Traditional Trade Store Audit</h3><h3 class="ar-only">شركة FMCG عالمية — تدقيق متاجر التجارة التقليدية</h3><p class="en-only">Quarterly audit of 1,000 stores tracking distribution, shelf-share, and chiller compliance for Mars Egypt.</p><p class="ar-only">تدقيق ربع سنوي لـ 1,000 متجر لتتبع التوزيع وحصة الرف والامتثال لمارس مصر.</p><div class="case-meta"><div class="case-meta-item"><strong>ADHOC Research</strong><span class="en-only-inline">Cairo, Egypt</span><span class="ar-only-inline">القاهرة، مصر</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Sample</span><span class="ar-only-inline">العينة</span></strong>1,000 Stores / 89 SKUs</div></div></div></div>
+      <div class="case-card" data-type="qualitative" onclick="showDetail('shukran')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FawsjmE4BbUBt2jPJJEVODqE6AA4Qsr-" alt="Shukran" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Qualitative</span><span class="case-tag ar-only-inline">نوعي</span><span class="case-tag en-only-inline">Field Research</span><span class="case-tag ar-only-inline">بحث ميداني</span><span class="case-tag en-only-inline">User Journeys</span><span class="case-tag ar-only-inline">رحلات المستخدم</span><span class="case-tag en-only-inline">Onboarding</span><span class="case-tag ar-only-inline">تجربة التسجيل</span></div><h3 class="en-only">Retail Loyalty E-Wallet</h3><h3 class="ar-only">محفظة إلكترونية لبرنامج ولاء</h3><p class="en-only">Bridging the 23% adoption gap by redesigning the onboarding for the GCC market.</p><p class="ar-only">سدّ فجوة تبنٍّ بلغت 23% عبر إعادة تصميم تجربة التسجيل لسوق الخليج.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">Retail Conglomerate</span><span class="ar-only-inline">مجموعة تجزئة</span></strong><span class="en-only-inline">GCC Market</span><span class="ar-only-inline">سوق الخليج</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Methods</span><span class="ar-only-inline">المنهجية</span></strong><span class="en-only-inline">Field Visits, IDIs</span><span class="ar-only-inline">زيارات ميدانية، مقابلات معمّقة</span></div></div></div></div>
+      <div class="case-card" data-type="qualitative" onclick="showDetail('coraly')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1RZapY97PX8lXfawST-TCiw-ti0DI2btu" alt="Coraly"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag en-only-inline">Qualitative</span><span class="case-tag ar-only-inline">نوعي</span><span class="case-tag en-only-inline">AI Product</span><span class="case-tag ar-only-inline">منتج ذكاء اصطناعي</span></div><h3 class="en-only">AI Real Estate CRM — Listing Flow</h3><h3 class="ar-only">نظام CRM عقاري ذكي — مسار إنشاء الإعلان</h3><p class="en-only">Revamping listing creation to cut a 45% drop-off and boost AI feature adoption.</p><p class="ar-only">إعادة تصميم تجربة إنشاء الإعلان لخفض معدل انسحاب بلغ 45% وزيادة استخدام ميزات الذكاء الاصطناعي.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">AI Startup</span><span class="ar-only-inline">شركة ناشئة في الذكاء الاصطناعي</span></strong><span class="en-only-inline">Real Estate CRM</span><span class="ar-only-inline">نظام CRM عقاري</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Sample</span><span class="ar-only-inline">العينة</span></strong><span class="en-only-inline">10 IDIs + 90 Users</span><span class="ar-only-inline">10 مقابلات معمّقة + 90 مستخدمًا</span></div></div></div></div>
+      <div class="case-card" data-type="quantitative" onclick="showDetail('propertyfinder')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1OpOmyPiaWlsP_cfSunftLQYaSj9JHGif" alt="Property Finder" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag purple en-only-inline">Quantitative</span><span class="case-tag purple ar-only-inline">كمي</span><span class="case-tag purple">NPS</span></div><h3 class="en-only">Leading Proptech Portal — NPS Program</h3><h3 class="ar-only">بوابة عقارية رائدة — برنامج NPS</h3><p class="en-only">Establishing the first-ever NPS framework for the leading property portal in MENA.</p><p class="ar-only">تأسيس أول إطار لقياس NPS في البوابة العقارية الرائدة بالشرق الأوسط وشمال أفريقيا.</p><div class="case-meta"><div class="case-meta-item"><strong><span class="en-only-inline">Proptech Leader</span><span class="ar-only-inline">شركة رائدة في التقنية العقارية</span></strong><span class="en-only-inline">UAE</span><span class="ar-only-inline">الإمارات</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Methods</span><span class="ar-only-inline">المنهجية</span></strong><span class="en-only-inline">NPS Survey Design</span><span class="ar-only-inline">تصميم استبيان NPS</span></div></div></div></div>
+      <div class="case-card" data-type="quantitative" onclick="showDetail('mars')"><div class="case-card-image"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1-k2ig7FeWI6u4rp3itP13TkYgKUiciQ6" alt="Mars Store Audit" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="case-card-body"><div class="case-tags"><span class="case-tag purple en-only-inline">Quantitative</span><span class="case-tag purple ar-only-inline">كمي</span><span class="case-tag purple en-only-inline">Store Audit</span><span class="case-tag purple ar-only-inline">تدقيق المتاجر</span><span class="case-tag purple">ND/SOA</span></div><h3 class="en-only">Global FMCG — Traditional Trade Store Audit</h3><h3 class="ar-only">شركة سلع استهلاكية عالمية — تدقيق متاجر التجارة التقليدية</h3><p class="en-only">Quarterly audit of 1,000 stores tracking distribution, shelf-share, and chiller compliance for Mars Egypt.</p><p class="ar-only">تدقيق ربع سنوي لـ 1,000 متجر يرصد التوزيع وحصة الرف والالتزام بمعايير الثلاجات لصالح مارس مصر.</p><div class="case-meta"><div class="case-meta-item"><strong>ADHOC Research</strong><span class="en-only-inline">Cairo, Egypt</span><span class="ar-only-inline">القاهرة، مصر</span></div><div class="case-meta-item"><strong><span class="en-only-inline">Sample</span><span class="ar-only-inline">العينة</span></strong><span class="en-only-inline">1,000 Stores / 89 SKUs</span><span class="ar-only-inline">1,000 متجر / 89 صنفًا</span></div></div></div></div>
     </div>
 
     <!-- Case detail pages are outside the section, as full-page overlays -->
@@ -1005,12 +1007,12 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <h2 class="section-title ar-only">خلف الكواليس</h2>
     </div>
     <div class="gallery-grid reveal">
-      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1Aol3BvJMyW2sFGAmUZ4wvx3-uNsk0Clp" alt="Field research — Saudi Arabia"><div class="gallery-tags"><span class="gallery-tag tag-location">🇸🇦 Saudi Arabia</span><span class="gallery-tag tag-activity">Field Research</span></div></div>
-      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/13gf3lYCQ4ZlCzk9p7xJRui6j9KwacBK0" alt="Conference — Dubai, PropertyFinder"><div class="gallery-tags"><span class="gallery-tag tag-location">🇦🇪 Dubai</span><span class="gallery-tag tag-company">PropertyFinder</span></div></div>
-      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/10snFZjPoJlWsWpwU2Y0hHHnA-e_fmY0x" alt="Stakeholder presentation — NPS, PropertyFinder, Egypt"><div class="gallery-tags"><span class="gallery-tag tag-location">🇪🇬 Egypt</span><span class="gallery-tag tag-company">PropertyFinder</span><span class="gallery-tag tag-activity">NPS</span></div></div>
-      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1qcwN480cLtqlf1rkBCNy69tbDUb6oF6J" alt="Store visit — Dubai, Field Research"><div class="gallery-tags"><span class="gallery-tag tag-location">🇦🇪 Dubai</span><span class="gallery-tag tag-activity">Field Research</span></div></div>
-      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1z0Vs51MVPJTBgEJd2e9WdE7pCI0j1beh" alt="Team workshop — Dubai, Coraly"><div class="gallery-tags"><span class="gallery-tag tag-location">🇦🇪 Dubai</span><span class="gallery-tag tag-company">Coraly</span></div></div>
-      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1w-MeGYcEfUyb4YlEPmwekbNt-ienr3Zy" alt="ThinkProp Training — Abu Dhabi"><div class="gallery-tags"><span class="gallery-tag tag-location">🇦🇪 Abu Dhabi</span><span class="gallery-tag tag-company">ThinkProp</span></div></div>
+      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1Aol3BvJMyW2sFGAmUZ4wvx3-uNsk0Clp" alt="Field research — Saudi Arabia"><div class="gallery-tags"><span class="gallery-tag tag-location"><span class="en-only-inline">🇸🇦 Saudi Arabia</span><span class="ar-only-inline">🇸🇦 السعودية</span></span><span class="gallery-tag tag-activity"><span class="en-only-inline">Field Research</span><span class="ar-only-inline">بحث ميداني</span></span></div></div>
+      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/13gf3lYCQ4ZlCzk9p7xJRui6j9KwacBK0" alt="Conference — Dubai, PropertyFinder"><div class="gallery-tags"><span class="gallery-tag tag-location"><span class="en-only-inline">🇦🇪 Dubai</span><span class="ar-only-inline">🇦🇪 دبي</span></span><span class="gallery-tag tag-company">PropertyFinder</span></div></div>
+      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/10snFZjPoJlWsWpwU2Y0hHHnA-e_fmY0x" alt="Stakeholder presentation — NPS, PropertyFinder, Egypt"><div class="gallery-tags"><span class="gallery-tag tag-location"><span class="en-only-inline">🇪🇬 Egypt</span><span class="ar-only-inline">🇪🇬 مصر</span></span><span class="gallery-tag tag-company">PropertyFinder</span><span class="gallery-tag tag-activity">NPS</span></div></div>
+      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1qcwN480cLtqlf1rkBCNy69tbDUb6oF6J" alt="Store visit — Dubai, Field Research"><div class="gallery-tags"><span class="gallery-tag tag-location"><span class="en-only-inline">🇦🇪 Dubai</span><span class="ar-only-inline">🇦🇪 دبي</span></span><span class="gallery-tag tag-activity"><span class="en-only-inline">Field Research</span><span class="ar-only-inline">بحث ميداني</span></span></div></div>
+      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1z0Vs51MVPJTBgEJd2e9WdE7pCI0j1beh" alt="Team workshop — Dubai, Coraly"><div class="gallery-tags"><span class="gallery-tag tag-location"><span class="en-only-inline">🇦🇪 Dubai</span><span class="ar-only-inline">🇦🇪 دبي</span></span><span class="gallery-tag tag-company">Coraly</span></div></div>
+      <div class="gallery-item"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1w-MeGYcEfUyb4YlEPmwekbNt-ienr3Zy" alt="ThinkProp Training — Abu Dhabi"><div class="gallery-tags"><span class="gallery-tag tag-location"><span class="en-only-inline">🇦🇪 Abu Dhabi</span><span class="ar-only-inline">🇦🇪 أبوظبي</span></span><span class="gallery-tag tag-company">ThinkProp</span></div></div>
     </div>
   </div>
 </section>
@@ -1026,14 +1028,14 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div class="cv-grid reveal">
       <div class="cv-column">
         <h3 class="cv-col-title"><svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" width="20" height="20"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><span class="en-only-inline">Experience</span><span class="ar-only-inline">الخبرة</span></h3>
-        <div class="cv-item"><div class="cv-date">2024 — 2026</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">User Research & Insights Lead</h4><h4 class="ar-only">قائد أبحاث المستخدم والرؤى</h4><p class="cv-company">Coraly AI — Dubai, UAE</p><p class="cv-desc en-only">Leading user research and insights for an AI-powered real estate CRM.</p><p class="cv-desc ar-only">قيادة أبحاث المستخدم والرؤى لنظام CRM عقاري مدعوم بالذكاء الاصطناعي.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1bHGdvkT2L6rahGw2BpeIfcXqlFTeOESM" alt="Coraly AI"></div></div></div>
-        <div class="cv-item"><div class="cv-date">2022 — 2024</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Product Strategist & UX Researcher</h4><h4 class="ar-only">استراتيجي منتجات وباحث تجربة المستخدم</h4><p class="cv-company">Property Finder — Cairo, Egypt</p><p class="cv-desc en-only">Led research for the largest property portal in MENA. Built first NPS framework.</p><p class="cv-desc ar-only">قيادة البحث لأكبر بوابة عقارية في المنطقة. بناء أول إطار عمل لبرنامج NPS.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1HC9lcTBkltw72Og2Pd2EdFT6zXW7W2It" alt="Property Finder"></div></div></div>
-        <div class="cv-item cv-hidden-extra"><div class="cv-date">2021 — 2022</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Consumer Insights Researcher</h4><h4 class="ar-only">باحث رؤى المستهلك</h4><p class="cv-company">MaxAB — Cairo, Egypt</p><p class="cv-desc en-only">Consumer and merchant research for a B2B e-commerce platform serving traditional retailers across Egypt.</p><p class="cv-desc ar-only">أبحاث المستهلك والتاجر لمنصة تجارة إلكترونية B2B تخدم تجار التجزئة التقليديين في مصر.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FHHvkQQSKpoo5meZHnTwbGAdb734HNnL" alt="MaxAB"></div></div></div><div class="cv-item"><div class="cv-date">2019 — 2021</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Senior Research Analyst</h4><h4 class="ar-only">محلل أبحاث أول</h4><p class="cv-company">Huawei Technologies — Cairo, Egypt</p><p class="cv-desc en-only">Market research and competitive analysis across MENA telecom and electronics.</p><p class="cv-desc ar-only">أبحاث السوق والمنافسين عبر قطاع الاتصالات.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1rXEa825Gy7R-4hQ1xGGWpUcZiIML_1KF" alt="Huawei"></div></div></div><div class="cv-item cv-hidden-extra"><div class="cv-date">2017 — 2019</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Research Analyst</h4><h4 class="ar-only">محلل أبحاث</h4><p class="cv-company">Point of View — Cairo, Egypt</p><p class="cv-desc en-only">Quantitative and qualitative market research across MENA — survey design, fieldwork coordination, and data analysis for FMCG, telecom, and financial services clients.</p><p class="cv-desc ar-only">أبحاث سوق كمية ونوعية عبر منطقة الشرق الأوسط وشمال أفريقيا — تصميم الاستبيانات وتنسيق العمل الميداني وتحليل البيانات لعملاء في قطاعات السلع الاستهلاكية والاتصالات والخدمات المالية.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/150fKVhUWXSxmImMUzCk-Cdbypuw6e4L9" alt="Point of View"></div></div></div><button type="button" class="cv-more-btn" onclick="toggleCvMore(this)" aria-expanded="false"><span class="cv-more-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span><span class="en-only-inline cv-more-label-en">+2 more</span><span class="ar-only-inline cv-more-label-ar">+2 إضافي</span></button>
+        <div class="cv-item"><div class="cv-date">2024 — 2026</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">User Research & Insights Lead</h4><h4 class="ar-only">قائد أبحاث المستخدم والرؤى</h4><p class="cv-company"><span class="en-only-inline">Coraly AI — Dubai, UAE</span><span class="ar-only-inline">Coraly AI — دبي، الإمارات</span></p><p class="cv-desc en-only">Leading user research and insights for an AI-powered real estate CRM.</p><p class="cv-desc ar-only">قيادة أبحاث المستخدم والرؤى لنظام CRM عقاري مدعوم بالذكاء الاصطناعي.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1bHGdvkT2L6rahGw2BpeIfcXqlFTeOESM" alt="Coraly AI"></div></div></div>
+        <div class="cv-item"><div class="cv-date">2022 — 2024</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Product Strategist & UX Researcher</h4><h4 class="ar-only">استراتيجي منتجات وباحث تجربة المستخدم</h4><p class="cv-company"><span class="en-only-inline">Property Finder — Cairo, Egypt</span><span class="ar-only-inline">Property Finder — القاهرة، مصر</span></p><p class="cv-desc en-only">Led research for the largest property portal in MENA. Built first NPS framework.</p><p class="cv-desc ar-only">قيادة الأبحاث في أكبر بوابة عقارية بالشرق الأوسط وشمال أفريقيا، وتأسيس أول إطار لقياس NPS.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1HC9lcTBkltw72Og2Pd2EdFT6zXW7W2It" alt="Property Finder"></div></div></div>
+        <div class="cv-item cv-hidden-extra"><div class="cv-date">2021 — 2022</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Consumer Insights Researcher</h4><h4 class="ar-only">باحث رؤى المستهلك</h4><p class="cv-company"><span class="en-only-inline">MaxAB — Cairo, Egypt</span><span class="ar-only-inline">MaxAB — القاهرة، مصر</span></p><p class="cv-desc en-only">Consumer and merchant research for a B2B e-commerce platform serving traditional retailers across Egypt.</p><p class="cv-desc ar-only">أبحاث المستهلكين والتجار لمنصة تجارة إلكترونية بين الشركات (B2B) تخدم تجار التجزئة التقليديين في مصر.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FHHvkQQSKpoo5meZHnTwbGAdb734HNnL" alt="MaxAB"></div></div></div><div class="cv-item"><div class="cv-date">2019 — 2021</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Senior Research Analyst</h4><h4 class="ar-only">محلل أبحاث أول</h4><p class="cv-company"><span class="en-only-inline">Huawei Technologies — Cairo, Egypt</span><span class="ar-only-inline">Huawei Technologies — القاهرة، مصر</span></p><p class="cv-desc en-only">Market research and competitive analysis across MENA telecom and electronics.</p><p class="cv-desc ar-only">أبحاث السوق وتحليل المنافسين في قطاعي الاتصالات والإلكترونيات بالشرق الأوسط وشمال أفريقيا.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1rXEa825Gy7R-4hQ1xGGWpUcZiIML_1KF" alt="Huawei"></div></div></div><div class="cv-item cv-hidden-extra"><div class="cv-date">2017 — 2019</div><div class="cv-role"><div class="cv-role-text"><h4 class="en-only">Research Analyst</h4><h4 class="ar-only">محلل أبحاث</h4><p class="cv-company"><span class="en-only-inline">Point of View — Cairo, Egypt</span><span class="ar-only-inline">Point of View — القاهرة، مصر</span></p><p class="cv-desc en-only">Quantitative and qualitative market research across MENA — survey design, fieldwork coordination, and data analysis for FMCG, telecom, and financial services clients.</p><p class="cv-desc ar-only">أبحاث سوق كمية ونوعية في منطقة الشرق الأوسط وشمال أفريقيا — تصميم الاستبيانات وتنسيق العمل الميداني وتحليل البيانات لعملاء في قطاعات السلع الاستهلاكية والاتصالات والخدمات المالية.</p></div><div class="cv-photo-placeholder"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/150fKVhUWXSxmImMUzCk-Cdbypuw6e4L9" alt="Point of View"></div></div></div><button type="button" class="cv-more-btn" onclick="toggleCvMore(this)" aria-expanded="false"><span class="cv-more-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span><span class="en-only-inline cv-more-label-en">+2 more</span><span class="ar-only-inline cv-more-label-ar">+2 أخرى</span></button>
       </div>
       <div class="cv-column">
         <h3 class="cv-col-title"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="20" height="20"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg><span class="en-only-inline">Education</span><span class="ar-only-inline">التعليم</span></h3>
-        <div class="cv-item"><div class="cv-date">MBA</div><div class="cv-role"><h4 class="en-only">MBA — Business Administration</h4><h4 class="ar-only">ماجستير إدارة الأعمال</h4><p class="cv-company">AAST Business School</p></div></div>
-        <div class="cv-item"><div class="cv-date">B.Sc.</div><div class="cv-role"><h4 class="en-only">B.Sc. Statistics & Social Computing</h4><h4 class="ar-only">بكالوريوس الإحصاء والحوسبة الاجتماعية</h4><p class="cv-company">Cairo University — Egypt</p></div></div>
+        <div class="cv-item"><div class="cv-date">MBA</div><div class="cv-role"><h4 class="en-only">MBA — Business Administration</h4><h4 class="ar-only">ماجستير إدارة الأعمال</h4><p class="cv-company"><span class="en-only-inline">AAST Business School</span><span class="ar-only-inline">كلية إدارة الأعمال — الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري</span></p></div></div>
+        <div class="cv-item"><div class="cv-date">B.Sc.</div><div class="cv-role"><h4 class="en-only">B.Sc. Statistics & Social Computing</h4><h4 class="ar-only">بكالوريوس الإحصاء والحوسبة الاجتماعية</h4><p class="cv-company"><span class="en-only-inline">Cairo University — Egypt</span><span class="ar-only-inline">جامعة القاهرة — مصر</span></p></div></div>
         <h3 class="cv-col-title" style="margin-top:40px;"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary)" stroke-width="2" stroke-linecap="round" width="20" height="20"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span class="en-only-inline">Certifications</span><span class="ar-only-inline">الشهادات</span></h3>
         <div class="cv-item"><div class="cv-date">2025</div><div class="cv-role"><h4 class="en-only">McKinsey.org Forward Program</h4><h4 class="ar-only">برنامج ماكنزي فوروارد</h4><p class="cv-company">McKinsey & Company</p></div></div>
         <div class="cv-item"><div class="cv-date">2021</div><div class="cv-role"><h4 class="en-only">Data Analysis Professional</h4><h4 class="ar-only">محترف تحليل البيانات</h4><p class="cv-company">Udacity</p></div></div>
@@ -1053,7 +1055,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <h2 class="section-title en-only">Let's work together.</h2>
     <h2 class="section-title ar-only">لنعمل معًا.</h2>
     <p class="contact-desc en-only">Whether you need a UX researcher, data analyst, or strategic thinker — I'd love to hear from you.</p>
-    <p class="contact-desc ar-only">سواء كنت تبحث عن باحث تجربة مستخدم أو محلل بيانات — يسعدني التواصل معك.</p>
+    <p class="contact-desc ar-only">سواء كنت تبحث عن باحث تجربة مستخدم أو محلل بيانات أو شريك في التفكير الاستراتيجي — يسعدني أن أسمع منك.</p>
     <div class="contact-links">
       <a href="mailto:e.nasraly@gmail.com" class="contact-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> e.nasraly@gmail.com</a>
       <a href="https://www.linkedin.com/in/emad-nasr07/" target="_blank" class="contact-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg> LinkedIn</a>
@@ -1072,9 +1074,9 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1FawsjmE4BbUBt2jPJJEVODqE6AA4Qsr-" alt="Shukran project cover" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:0">
     </div>
     <div class="case-hero-overlay">
-      <span class="case-type-badge badge-qual">Qualitative</span>
+      <span class="case-type-badge badge-qual"><span class="en-only-inline">Qualitative</span><span class="ar-only-inline">نوعي</span></span>
       <h1 class="en-only">Retail Loyalty E-Wallet — Bridging the 23% Adoption Gap</h1>
-      <h1 class="ar-only">محفظة ولاء التجزئة — سد فجوة التبني بنسبة 23%</h1>
+      <h1 class="ar-only">محفظة إلكترونية لبرنامج ولاء — سدّ فجوة التبنّي البالغة 23%</h1>
     </div>
   </div>
   <div class="case-content">
@@ -1084,12 +1086,12 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div class="bh-overview-grid">
       <div class="bh-card bh-card-light">
         <p class="en-only">Shukran is a premier retail loyalty program by the Landmark Group. Despite high visibility across GCC markets, the e-wallet had a significant adoption gap — only a fraction of members activated the digital wallet, with a 23% gap between awareness and activation. The challenge was to uncover the root causes and redesign the onboarding experience.</p>
-        <p class="ar-only">شكرًا برنامج ولاء تجزئة رائد من مجموعة لاندمارك. رغم الانتشار الواسع في أسواق الخليج، عانت المحفظة الإلكترونية من فجوة تبنٍّ كبيرة بنسبة 23% بين الوعي والتفعيل. كان التحدي هو كشف الأسباب الجذرية وإعادة تصميم تجربة التسجيل.</p>
+        <p class="ar-only">«شكرًا» برنامج ولاء رائد في قطاع التجزئة تابع لمجموعة لاندمارك. ورغم حضوره الواسع في أسواق الخليج، عانت محفظته الإلكترونية من فجوة تبنٍّ واضحة: نسبة محدودة من الأعضاء فعّلت المحفظة، بفارق 23% بين المعرفة بها وتفعيلها. كان التحدي كشف الأسباب الجذرية وإعادة تصميم تجربة التسجيل.</p>
       </div>
       <div class="bh-meta-stack">
-        <div class="bh-card bh-card-dark"><p><strong>Role:</strong> Lead UX Researcher</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Methods:</strong> Mystery Shopping, Contextual Inquiry, Personas</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Industry:</strong> Retail / Loyalty / Fintech</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Role:</strong> Lead UX Researcher</p><p class="ar-only"><strong>الدور:</strong> باحث تجربة مستخدم رئيسي</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Methods:</strong> Mystery Shopping, Contextual Inquiry, Personas</p><p class="ar-only"><strong>المنهجية:</strong> المتسوق الخفي، الاستقصاء السياقي، شخصيات المستخدمين</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Industry:</strong> Retail / Loyalty / Fintech</p><p class="ar-only"><strong>القطاع:</strong> التجزئة / برامج الولاء / التقنية المالية</p></div>
       </div>
     </div>
 
@@ -1097,7 +1099,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <span class="bh-section-label"><span class="en-only-inline">Problem</span><span class="ar-only-inline">المشكلة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:48px">
       <p class="en-only">Despite millions of Shukran members, the e-wallet activation remained critically low. Cashiers were overwhelmed in high-traffic environments and couldn't guide customers through activation. Language barriers compounded the issue — many customers spoke Arabic while the app defaulted to English. The wallet felt like a hidden feature rather than a gateway.</p>
-      <p class="ar-only">رغم ملايين أعضاء شكرًا، ظل تفعيل المحفظة الإلكترونية منخفضًا بشكل حرج. كان الكاشيرون مشغولين ولا يستطيعون مساعدة العملاء. حواجز اللغة فاقمت المشكلة — كثير من العملاء يتحدثون العربية بينما التطبيق كان بالإنجليزية.</p>
+      <p class="ar-only">رغم ملايين الأعضاء في «شكرًا»، ظل تفعيل المحفظة الإلكترونية منخفضًا للغاية. كان موظفو الكاشير تحت ضغط الزحام ولا يستطيعون إرشاد العملاء خلال خطوات التفعيل. وزادت حواجز اللغة المشكلة تعقيدًا؛ فكثير من العملاء يتحدثون العربية بينما يفتح التطبيق بالإنجليزية افتراضيًا. بدت المحفظة ميزة مخفية لا بوابة دخول.</p>
     </div>
 
     <!-- Results in Numbers -->
@@ -1106,39 +1108,39 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-stat-card">
         <div class="bh-stat-num">23%</div>
         <div class="bh-stat-text en-only">Adoption gap between awareness and activation — nearly 1 in 4 aware members never activated the wallet.</div>
-        <div class="bh-stat-text ar-only">فجوة التبني بين الوعي والتفعيل — واحد من كل 4 أعضاء واعين لم يفعّلوا المحفظة.</div>
+        <div class="bh-stat-text ar-only">فجوة التبنّي بين المعرفة والتفعيل — نحو عضو من كل 4 ممن يعرفون المحفظة لم يفعّلها.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">3</div>
         <div class="bh-stat-text en-only">Flagship stores audited through mystery shopping and contextual inquiry field visits.</div>
-        <div class="bh-stat-text ar-only">متاجر رئيسية تم تدقيقها عبر التسوق الخفي والاستقصاء السياقي.</div>
+        <div class="bh-stat-text ar-only">متاجر رئيسية جرت زيارتها ميدانيًا بأسلوبي المتسوق الخفي والاستقصاء السياقي.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">3</div>
         <div class="bh-stat-text en-only">Detailed personas created to capture distinct user segments and their unique activation barriers.</div>
-        <div class="bh-stat-text ar-only">شخصيات مفصلة تم إنشاؤها لتمثيل شرائح المستخدمين المختلفة وعوائق التفعيل.</div>
+        <div class="bh-stat-text ar-only">شخصيات مستخدمين مفصّلة تمثّل شرائح مختلفة وعوائق التفعيل الخاصة بكل منها.</div>
       </div>
       <div class="bh-stat-card">
-        <div class="bh-stat-num">6w</div>
+        <div class="bh-stat-num"><span class="en-only-inline">6w</span><span class="ar-only-inline">6</span></div>
         <div class="bh-stat-text en-only">End-to-end project duration — from field research to redesigned onboarding flow delivery.</div>
-        <div class="bh-stat-text ar-only">مدة المشروع الكاملة — من البحث الميداني إلى تسليم تدفق التسجيل المعاد تصميمه.</div>
+        <div class="bh-stat-text ar-only">أسابيع هي مدة المشروع كاملًا — من البحث الميداني إلى تسليم تجربة التسجيل بتصميمها الجديد.</div>
       </div>
     </div>
 
     <!-- Research -->
     <span class="bh-section-label"><span class="en-only-inline">Research</span><span class="ar-only-inline">البحث</span></span>
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px">
-      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">Why do aware members fail to activate the e-wallet despite seeing it in-store?</p><p class="ar-only">لماذا يفشل الأعضاء الواعون في تفعيل المحفظة رغم رؤيتها في المتجر؟</p></div>
-      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">What environmental and language barriers prevent cashier-assisted onboarding?</p><p class="ar-only">ما الحواجز البيئية واللغوية التي تمنع التسجيل بمساعدة الكاشير؟</p></div>
+      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">Why do aware members fail to activate the e-wallet despite seeing it in-store?</p><p class="ar-only">لماذا لا يفعّل الأعضاء المحفظة رغم معرفتهم بها ورؤيتها داخل المتجر؟</p></div>
+      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">What environmental and language barriers prevent cashier-assisted onboarding?</p><p class="ar-only">ما العوائق المرتبطة ببيئة المتجر واللغة التي تحول دون التسجيل بمساعدة الكاشير؟</p></div>
     </div>
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px">
       <div class="bh-full-image" style="flex:1;min-width:280px;position:relative;margin:0">
         <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1gGomldb18mc7RydLRLNbJRLgVAENZij5" alt="Field visit">
-        <span class="case-visual-label">Field Visit — Store Audit</span>
+        <span class="case-visual-label"><span class="en-only-inline">Field Visit — Store Audit</span><span class="ar-only-inline">زيارة ميدانية — تدقيق المتجر</span></span>
       </div>
       <div class="bh-full-image" style="flex:1;min-width:280px;position:relative;margin:0">
         <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1bpS77z6rRvLoCGRJtkyQi_UWPfIF2dZd" alt="Store context" style="object-position:center top">
-        <span class="case-visual-label">Store Environment</span>
+        <span class="case-visual-label"><span class="en-only-inline">Store Environment</span><span class="ar-only-inline">بيئة المتجر</span></span>
       </div>
     </div>
 
@@ -1146,7 +1148,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <span class="bh-section-label"><span class="en-only-inline">User Journey</span><span class="ar-only-inline">رحلة المستخدم</span></span>
     <div class="bh-full-image" style="position:relative">
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1fztKqntLJEJQLRlG92B71GCz4GODZV9c" alt="User journey map" style="object-fit:contain;height:auto">
-      <span class="case-visual-label">User Journey Map</span>
+      <span class="case-visual-label"><span class="en-only-inline">User Journey Map</span><span class="ar-only-inline">خريطة رحلة المستخدم</span></span>
     </div>
 
     <!-- Insights -->
@@ -1156,31 +1158,31 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-insight-card en-only"><strong>Bilingual Experience</strong><br>Arabic and English support was critical. Many customers abandoned activation when faced with English-only interfaces.</div>
       <div class="bh-insight-card en-only"><strong>Speed of Activation</strong><br>The flow had to be lightning-fast to match the retail context — customers wouldn't wait more than 30 seconds at checkout.</div>
       <div class="bh-insight-card en-only"><strong>Store-to-App Bridge</strong><br>Connecting the physical store environment to the digital wallet required clear visual cues and minimal friction.</div>
-      <div class="bh-insight-card ar-only"><strong>تسجيل ذاتي</strong><br>المستخدمون بحاجة للتفعيل دون مساعدة الكاشير — الموظفون مشغولون جداً في أوقات الذروة.</div>
-      <div class="bh-insight-card ar-only"><strong>تجربة ثنائية اللغة</strong><br>دعم العربية والإنجليزية كان حيوياً. كثير من العملاء تخلوا عن التفعيل أمام واجهة إنجليزية فقط.</div>
-      <div class="bh-insight-card ar-only"><strong>سرعة التفعيل</strong><br>يجب أن يكون التدفق سريعاً جداً ليتناسب مع سياق التجزئة — العملاء لن ينتظروا أكثر من 30 ثانية.</div>
-      <div class="bh-insight-card ar-only"><strong>جسر المتجر-التطبيق</strong><br>ربط المتجر الفعلي بالمحفظة الرقمية يتطلب إشارات بصرية واضحة وحد أدنى من الاحتكاك.</div>
+      <div class="bh-insight-card ar-only"><strong>تسجيل ذاتي</strong><br>يحتاج المستخدمون إلى تفعيل المحفظة دون مساعدة الكاشير؛ فالموظفون مشغولون للغاية في أوقات الذروة.</div>
+      <div class="bh-insight-card ar-only"><strong>تجربة ثنائية اللغة</strong><br>دعم العربية والإنجليزية ضرورة لا خيار؛ فكثير من العملاء تركوا التفعيل حين واجهتهم واجهة بالإنجليزية فقط.</div>
+      <div class="bh-insight-card ar-only"><strong>سرعة التفعيل</strong><br>يجب أن تكون الخطوات سريعة للغاية لتناسب إيقاع المتجر — فالعميل لن ينتظر أكثر من 30 ثانية عند الكاشير.</div>
+      <div class="bh-insight-card ar-only"><strong>جسر بين المتجر والتطبيق</strong><br>ربط المتجر الفعلي بالمحفظة الرقمية يتطلب إشارات بصرية واضحة وأقل قدر ممكن من العوائق.</div>
     </div>
 
     <!-- Persona -->
     <span class="bh-section-label"><span class="en-only-inline">Personas</span><span class="ar-only-inline">الشخصيات</span></span>
     <div class="bh-full-image" style="position:relative">
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1yyCmJ6oIdjFTDjPhjTzNhUH2vRCktTRf" alt="Persona card" style="object-fit:contain;height:auto">
-      <span class="case-visual-label">Persona Card</span>
+      <span class="case-visual-label"><span class="en-only-inline">Persona Card</span><span class="ar-only-inline">بطاقة شخصية المستخدم</span></span>
     </div>
 
     <!-- UI Design -->
     <span class="bh-section-label"><span class="en-only-inline">UI Design</span><span class="ar-only-inline">تصميم الواجهة</span></span>
     <div class="bh-full-image" style="position:relative">
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1DwEu_3FeFnRtrGlxrRyFfFTjd5DnX8Z7" alt="Redesigned onboarding screens" style="object-fit:contain;height:auto">
-      <span class="case-visual-label">Redesigned Onboarding Flow (EN + AR)</span>
+      <span class="case-visual-label"><span class="en-only-inline">Redesigned Onboarding Flow (EN + AR)</span><span class="ar-only-inline">تجربة التسجيل بعد إعادة التصميم (عربي + إنجليزي)</span></span>
     </div>
 
     <!-- Outcome -->
     <span class="bh-section-label"><span class="en-only-inline">Outcome</span><span class="ar-only-inline">النتيجة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:24px">
       <p class="en-only">Created a redesigned onboarding flow using AI tools (UX Pilot + Figma) — transforming the wallet from a hidden feature to a high-intent entry point with full EN/AR support. Delivered a complete research report, 3 detailed personas, a user journey map, and a fully redesigned onboarding flow, directly addressing the 23% adoption gap within 6 weeks.</p>
-      <p class="ar-only">تم إعادة تصميم تدفق التسجيل باستخدام أدوات AI (UX Pilot + Figma) — مما حوّل المحفظة من ميزة مخفية إلى نقطة دخول رئيسية مع دعم كامل EN/AR. تم تسليم تقرير بحثي كامل و3 شخصيات مفصلة وخريطة رحلة مستخدم وتدفق تسجيل معاد تصميمه بالكامل خلال 6 أسابيع.</p>
+      <p class="ar-only">أُعيد تصميم تجربة التسجيل بالاستعانة بأدوات الذكاء الاصطناعي (UX Pilot وFigma)، فتحوّلت المحفظة من ميزة مخفية إلى نقطة دخول واضحة مع دعم كامل للعربية والإنجليزية. شملت المخرجات تقريرًا بحثيًا كاملًا، و3 شخصيات مفصّلة، وخريطة رحلة المستخدم، وتجربة تسجيل معاد تصميمها بالكامل — في معالجة مباشرة لفجوة التبنّي البالغة 23% خلال 6 أسابيع.</p>
     </div>
 
   </div>
@@ -1195,9 +1197,9 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1RZapY97PX8lXfawST-TCiw-ti0DI2btu" alt="Coraly project cover" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:0">
     </div>
     <div class="case-hero-overlay">
-      <span class="case-type-badge badge-qual">Qualitative</span>
+      <span class="case-type-badge badge-qual"><span class="en-only-inline">Qualitative</span><span class="ar-only-inline">نوعي</span></span>
       <h1 class="en-only">AI Real Estate CRM — Revamping the Listing Flow</h1>
-      <h1 class="ar-only">نظام CRM عقاري ذكي — إعادة تصميم تدفق الإعلانات</h1>
+      <h1 class="ar-only">نظام CRM عقاري ذكي — إعادة تصميم مسار إنشاء الإعلان</h1>
     </div>
   </div>
   <div class="case-content">
@@ -1207,12 +1209,12 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div class="bh-overview-grid">
       <div class="bh-card bh-card-light">
         <p class="en-only">Coraly is an AI-powered real estate CRM with 80+ capabilities. Despite its powerful feature set, the listing creation flow lacked a seamless journey — AI capabilities only surfaced when manually triggered, rather than being naturally woven into the experience. This resulted in a 45% drop-off rate during listing creation.</p>
-        <p class="ar-only">كورالي نظام CRM عقاري مدعوم بالذكاء الاصطناعي مع أكثر من 80 قدرة. رغم قوة المنصة، افتقرت تجربة إنشاء الإعلانات لرحلة سلسة مما أدى إلى معدل انسحاب 45%.</p>
+        <p class="ar-only">كورالي نظام CRM عقاري مدعوم بالذكاء الاصطناعي يضم أكثر من 80 خاصية. ورغم قوة خصائصه، افتقر مسار إنشاء الإعلان إلى رحلة سلسة؛ فخصائص الذكاء الاصطناعي لا تظهر إلا إذا شغّلها المستخدم يدويًا بدل أن تكون جزءًا طبيعيًا من التجربة. والنتيجة: معدل انسحاب 45% أثناء إنشاء الإعلان.</p>
       </div>
       <div class="bh-meta-stack">
-        <div class="bh-card bh-card-dark"><p><strong>Role:</strong> Senior UX Researcher</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Methods:</strong> IDIs, Usability Testing, Journey Mapping</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Industry:</strong> PropTech / AI</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Role:</strong> Senior UX Researcher</p><p class="ar-only"><strong>الدور:</strong> باحث أول لتجربة المستخدم</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Methods:</strong> IDIs, Usability Testing, Journey Mapping</p><p class="ar-only"><strong>المنهجية:</strong> مقابلات معمّقة، اختبارات قابلية الاستخدام، خرائط الرحلة</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Industry:</strong> PropTech / AI</p><p class="ar-only"><strong>القطاع:</strong> التقنية العقارية / الذكاء الاصطناعي</p></div>
       </div>
     </div>
 
@@ -1220,7 +1222,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <span class="bh-section-label"><span class="en-only-inline">Problem</span><span class="ar-only-inline">المشكلة</span></span>
     <div class="bh-card bh-card-light">
       <p class="en-only">Users were abandoning the listing creation flow halfway through. AI features — the product's core differentiator — were buried behind toggles and secondary menus. Less than 70% of users ever touched their account balance. The experience felt disjointed rather than intelligent.</p>
-      <p class="ar-only">كان المستخدمون يتخلون عن تدفق إنشاء الإعلانات في منتصف الطريق. ميزات الذكاء الاصطناعي كانت مخفية خلف أزرار ثانوية. أقل من 70% من المستخدمين استخدموا رصيد حسابهم.</p>
+      <p class="ar-only">كان المستخدمون يتركون مسار إنشاء الإعلان في منتصفه. وكانت ميزات الذكاء الاصطناعي — وهي ما يميّز المنتج — مدفونة خلف أزرار تبديل وقوائم ثانوية. أقل من 70% من المستخدمين استخدموا رصيد حساباتهم. بدت التجربة مفككة لا ذكية.</p>
     </div>
 
     <!-- Results in Numbers -->
@@ -1229,37 +1231,37 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-stat-card">
         <div class="bh-stat-num">45%</div>
         <div class="bh-stat-text en-only">Drop-off rate during listing creation — nearly half of all users abandoned before publishing.</div>
-        <div class="bh-stat-text ar-only">معدل الانسحاب أثناء إنشاء الإعلانات — ما يقرب من نصف المستخدمين تخلوا قبل النشر.</div>
+        <div class="bh-stat-text ar-only">معدل الانسحاب أثناء إنشاء الإعلان — نحو نصف المستخدمين توقفوا قبل النشر.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">&lt;70%</div>
         <div class="bh-stat-text en-only">Balance usage rate — most users never fully explored the AI capabilities available to them.</div>
-        <div class="bh-stat-text ar-only">معدل استخدام الرصيد — معظم المستخدمين لم يستكشفوا قدرات الذكاء الاصطناعي المتاحة بالكامل.</div>
+        <div class="bh-stat-text ar-only">معدل استخدام الرصيد — معظم المستخدمين لم يستكشفوا كامل إمكانات الذكاء الاصطناعي المتاحة لهم.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">10</div>
         <div class="bh-stat-text en-only">In-depth interviews conducted with real estate agents and brokers across Dubai.</div>
-        <div class="bh-stat-text ar-only">مقابلات معمقة أجريت مع وكلاء ووسطاء عقاريين عبر دبي.</div>
+        <div class="bh-stat-text ar-only">مقابلات معمّقة مع وكلاء ووسطاء عقاريين في دبي.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">90</div>
         <div class="bh-stat-text en-only">Usability tests validated the redesigned flow before launch.</div>
-        <div class="bh-stat-text ar-only">اختبار قابلية استخدام للتحقق من التدفق الجديد قبل الإطلاق.</div>
+        <div class="bh-stat-text ar-only">اختبار قابلية استخدام للتحقق من المسار الجديد قبل الإطلاق.</div>
       </div>
     </div>
 
     <!-- Research -->
     <span class="bh-section-label"><span class="en-only-inline">Research</span><span class="ar-only-inline">البحث</span></span>
     <div class="bh-card-grid" style="margin-bottom:48px">
-      <div class="bh-card bh-card-dark"><p class="en-only">How do real estate agents currently create listings across different platforms?</p><p class="ar-only">كيف ينشئ الوكلاء العقاريون الإعلانات حاليًا عبر المنصات المختلفة؟</p></div>
-      <div class="bh-card bh-card-dark"><p class="en-only">What prevents agents from using AI features during the listing flow?</p><p class="ar-only">ما الذي يمنع الوكلاء من استخدام ميزات الذكاء الاصطناعي أثناء تدفق الإعلانات؟</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only">How do real estate agents currently create listings across different platforms?</p><p class="ar-only">كيف ينشئ الوكلاء العقاريون إعلاناتهم حاليًا على المنصات المختلفة؟</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only">What prevents agents from using AI features during the listing flow?</p><p class="ar-only">ما الذي يمنع الوكلاء من استخدام ميزات الذكاء الاصطناعي أثناء إنشاء الإعلان؟</p></div>
     </div>
 
     <!-- User Journey -->
     <span class="bh-section-label"><span class="en-only-inline">User Journey</span><span class="ar-only-inline">رحلة المستخدم</span></span>
     <div class="bh-full-image" style="position:relative">
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1JS3T0MlgbMUrDn0a9flwTgfUrwZzem_w" alt="Customer journey map">
-      <span class="case-visual-label">Customer Journey Map</span>
+      <span class="case-visual-label"><span class="en-only-inline">Customer Journey Map</span><span class="ar-only-inline">خريطة رحلة العميل</span></span>
     </div>
 
     <!-- Insights -->
@@ -1269,26 +1271,26 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-insight-card en-only">Agents want speed above all. The flow must feel faster than competitors, not slower.</div>
       <div class="bh-insight-card en-only">Visual previews of AI suggestions build trust. Agents need to see value before committing.</div>
       <div class="bh-insight-card en-only">The balance/credits system confused users — simpler pricing language increased engagement.</div>
-      <div class="bh-insight-card ar-only">يجب أن تكون ميزات الذكاء الاصطناعي مدمجة بشكل طبيعي — لا مخفية خلف نقرات إضافية.</div>
-      <div class="bh-insight-card ar-only">يريد الوكلاء السرعة قبل كل شيء. يجب أن يكون التدفق أسرع من المنافسين.</div>
-      <div class="bh-insight-card ar-only">المعاينات البصرية لاقتراحات الذكاء الاصطناعي تبني الثقة. يحتاج الوكلاء لرؤية القيمة أولاً.</div>
-      <div class="bh-insight-card ar-only">نظام الرصيد/الاعتمادات أربك المستخدمين — لغة تسعير أبسط زادت التفاعل.</div>
+      <div class="bh-insight-card ar-only">يجب أن تكون ميزات الذكاء الاصطناعي جزءًا طبيعيًا من المسار لا مخفية خلف نقرات إضافية — فالوكلاء لن يبحثوا عنها.</div>
+      <div class="bh-insight-card ar-only">يريد الوكلاء السرعة قبل كل شيء. يجب أن يبدو المسار أسرع من المنافسين لا أبطأ.</div>
+      <div class="bh-insight-card ar-only">المعاينة البصرية لاقتراحات الذكاء الاصطناعي تبني الثقة؛ فالوكلاء يحتاجون إلى رؤية القيمة قبل الالتزام.</div>
+      <div class="bh-insight-card ar-only">نظام الرصيد والنقاط أربك المستخدمين — وتبسيط لغة التسعير زاد التفاعل.</div>
     </div>
 
     <!-- UI Design -->
     <span class="bh-section-label"><span class="en-only-inline">UI Design</span><span class="ar-only-inline">تصميم الواجهة</span></span>
     <div class="case-visuals" style="margin-bottom:48px">
-      <div class="case-visual-placeholder" style="padding:0;border:none;border-radius:20px"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1J365wFFe0ibckRLyyGv-bJYExAmt2wa-" alt="Before: Old listing flow" style="width:100%;height:100%;object-fit:cover;border-radius:20px"><span class="case-visual-label">Before — Old Listing Flow</span></div>
-      <div class="case-visual-placeholder" style="padding:0;border:none;border-radius:20px"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1M4r8CV8bSpjymcVR6PaXQ3aIiMX3xcHn" alt="After: Redesigned flow" style="width:100%;height:100%;object-fit:cover;border-radius:20px"><span class="case-visual-label">After — Redesigned Flow</span></div>
+      <div class="case-visual-placeholder" style="padding:0;border:none;border-radius:20px"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1J365wFFe0ibckRLyyGv-bJYExAmt2wa-" alt="Before: Old listing flow" style="width:100%;height:100%;object-fit:cover;border-radius:20px"><span class="case-visual-label"><span class="en-only-inline">Before — Old Listing Flow</span><span class="ar-only-inline">قبل — المسار القديم لإنشاء الإعلان</span></span></div>
+      <div class="case-visual-placeholder" style="padding:0;border:none;border-radius:20px"><img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1M4r8CV8bSpjymcVR6PaXQ3aIiMX3xcHn" alt="After: Redesigned flow" style="width:100%;height:100%;object-fit:cover;border-radius:20px"><span class="case-visual-label"><span class="en-only-inline">After — Redesigned Flow</span><span class="ar-only-inline">بعد — المسار بعد إعادة التصميم</span></span></div>
     </div>
 
     <!-- Outcome -->
     <span class="bh-section-label"><span class="en-only-inline">Outcome</span><span class="ar-only-inline">النتيجة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:24px">
       <p class="en-only">Reduced listing creation drop-off from 45% to 18%. AI feature adoption increased by 3.2× within the first month. Balance usage grew from less than 70% to 92% as the redesigned flow naturally guided users through AI capabilities. Delivered a complete customer journey map, redesigned listing flow, and comprehensive usability report.</p>
-      <p class="ar-only">تقليل معدل الانسحاب من 45% إلى 18%. زاد تبني ميزات الذكاء الاصطناعي بمقدار 3.2× خلال الشهر الأول. نما استخدام الرصيد من أقل من 70% إلى 92%. تم تسليم خريطة رحلة عميل كاملة وتدفق إعلانات معاد تصميمه وتقرير قابلية استخدام شامل.</p>
+      <p class="ar-only">انخفض معدل الانسحاب أثناء إنشاء الإعلان من 45% إلى 18%. وارتفع استخدام ميزات الذكاء الاصطناعي 3.2 مرة خلال الشهر الأول. وزاد استخدام الرصيد من أقل من 70% إلى 92% بعدما صار المسار الجديد يقود المستخدمين تلقائيًا إلى خصائص الذكاء الاصطناعي. شملت المخرجات خريطة كاملة لرحلة العميل، ومسارًا معاد تصميمه لإنشاء الإعلان، وتقريرًا شاملًا لقابلية الاستخدام.</p>
     </div>
-    <div style="text-align:center;padding:20px 0"><a href="https://www.coraly.ai" target="_blank" style="display:inline-block;background:#1B1B1F;color:#fff;padding:14px 32px;border-radius:100px;font-weight:600;font-size:0.9rem;text-decoration:none;font-family:var(--font-body);transition:all 0.3s ease">Visit coraly.ai &rarr;</a></div>
+    <div style="text-align:center;padding:20px 0"><a href="https://www.coraly.ai" target="_blank" style="display:inline-block;background:#1B1B1F;color:#fff;padding:14px 32px;border-radius:100px;font-weight:600;font-size:0.9rem;text-decoration:none;font-family:var(--font-body);transition:all 0.3s ease"><span class="en-only-inline">Visit coraly.ai &rarr;</span><span class="ar-only-inline">زيارة coraly.ai &larr;</span></a></div>
 
   </div>
 </div>
@@ -1301,7 +1303,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1OpOmyPiaWlsP_cfSunftLQYaSj9JHGif" alt="Property Finder NPS cover" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:0">
     </div>
     <div class="case-hero-overlay">
-      <span class="case-type-badge badge-quant">Quantitative</span>
+      <span class="case-type-badge badge-quant"><span class="en-only-inline">Quantitative</span><span class="ar-only-inline">كمي</span></span>
       <h1 class="en-only">Leading Proptech Portal — First NPS Program</h1>
       <h1 class="ar-only">بوابة عقارية رائدة — أول برنامج NPS</h1>
     </div>
@@ -1313,26 +1315,26 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div class="bh-overview-grid">
       <div class="bh-card bh-card-light">
         <p class="en-only">Designed and launched the first-ever NPS (Net Promoter Score) program for the leading property portal in MENA. Built the survey instrument from scratch using Qualtrics, defined segmentation logic across user types (Buyers, Renters, Agents), and established a recurring quarterly measurement cadence that became the organization's primary voice-of-customer tool.</p>
-        <p class="ar-only">صممت وأطلقت أول برنامج NPS (صافي نقاط الترويج) للبوابة العقارية الرائدة في المنطقة. بناء أداة الاستبيان من الصفر باستخدام Qualtrics وتحديد منطق التقسيم عبر أنواع المستخدمين (المشترين والمستأجرين والوكلاء) وإنشاء إيقاع قياس ربع سنوي متكرر.</p>
+        <p class="ar-only">صمّمتُ وأطلقتُ أول برنامج لقياس مؤشر صافي الترويج (NPS) في البوابة العقارية الرائدة بالشرق الأوسط وشمال أفريقيا. بنيتُ الاستبيان من الصفر على Qualtrics، وحددتُ منطق تقسيم المستخدمين بحسب فئاتهم (مشترون، مستأجرون، وكلاء)، وأرسيتُ دورة قياس ربع سنوية أصبحت الأداة الرئيسية لصوت العميل في المؤسسة.</p>
       </div>
       <div class="bh-meta-stack">
-        <div class="bh-card bh-card-dark"><p><strong>Role:</strong> Product Strategist & UX Researcher</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Methods:</strong> NPS Survey Design, Quantitative Analysis, Qualtrics</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Industry:</strong> PropTech / Real Estate</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Role:</strong> Product Strategist & UX Researcher</p><p class="ar-only"><strong>الدور:</strong> استراتيجي منتجات وباحث تجربة المستخدم</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Methods:</strong> NPS Survey Design, Quantitative Analysis, Qualtrics</p><p class="ar-only"><strong>المنهجية:</strong> تصميم استبيان NPS، التحليل الكمي، Qualtrics</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Industry:</strong> PropTech / Real Estate</p><p class="ar-only"><strong>القطاع:</strong> التقنية العقارية / العقارات</p></div>
       </div>
     </div>
 
     <!-- Presenting photo — top -->
     <div class="bh-full-image" style="position:relative;height:380px">
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/10snFZjPoJlWsWpwU2Y0hHHnA-e_fmY0x" alt="Emad presenting NPS findings">
-      <span class="case-visual-label">Presenting NPS Findings</span>
+      <span class="case-visual-label"><span class="en-only-inline">Presenting NPS Findings</span><span class="ar-only-inline">عرض نتائج NPS</span></span>
     </div>
 
     <!-- Problem -->
     <span class="bh-section-label"><span class="en-only-inline">Problem</span><span class="ar-only-inline">المشكلة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:48px">
       <p class="en-only">The portal had no systematic way to measure customer satisfaction or loyalty. Product decisions were made without quantifiable customer sentiment data. Different teams used different metrics, making cross-functional alignment impossible. A unified NPS program was needed to create a single source of truth — one that could segment by user type and track trends over time.</p>
-      <p class="ar-only">لم يكن لدى البوابة طريقة منهجية لقياس رضا العملاء أو ولائهم. كانت قرارات المنتج تُتخذ دون بيانات كمية. فرق مختلفة تستخدم مقاييس مختلفة. كان برنامج NPS موحد ضروريًا لإنشاء مصدر واحد للحقيقة يمكنه التقسيم حسب نوع المستخدم وتتبع الاتجاهات عبر الزمن.</p>
+      <p class="ar-only">لم تكن لدى البوابة طريقة منهجية لقياس رضا العملاء أو ولائهم. كانت قرارات المنتج تُتخذ دون بيانات كمية عن انطباعات العملاء، وكانت الفرق تعتمد مقاييس مختلفة جعلت التوافق بينها مستحيلًا. كان لا بد من برنامج NPS موحّد يوفّر مرجعًا واحدًا موثوقًا، يتيح التقسيم بحسب فئة المستخدم ومتابعة الاتجاهات عبر الزمن.</p>
     </div>
 
     <!-- Results in Numbers -->
@@ -1341,22 +1343,22 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-stat-card">
         <div class="bh-stat-num">13</div>
         <div class="bh-stat-text en-only">Consumer NPS score in H2-2024 — a +7 point increase from 6 in June 2024, driven by promoter share growth.</div>
-        <div class="bh-stat-text ar-only">درجة NPS للمستهلك في النصف الثاني 2024 — زيادة +7 نقاط من 6 في يونيو 2024.</div>
+        <div class="bh-stat-text ar-only">مؤشر NPS للمستهلكين في النصف الثاني من 2024 — بزيادة 7 نقاط عن 6 في يونيو 2024، بفضل ارتفاع نسبة المروّجين.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">3.9K</div>
         <div class="bh-stat-text en-only">Total survey responses collected (N = 3,954) — providing statistically robust data across all user segments.</div>
-        <div class="bh-stat-text ar-only">إجمالي استجابات الاستبيان (N = 3,954) — توفير بيانات قوية إحصائياً عبر جميع الشرائح.</div>
+        <div class="bh-stat-text ar-only">إجمالي الردود على الاستبيان (N = 3,954) — بيانات متينة إحصائيًا لجميع شرائح المستخدمين.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">45</div>
         <div class="bh-stat-text en-only">Peak Buyer NPS score (Oct) — the highest monthly score since program launch, beating previous record of 15.</div>
-        <div class="bh-stat-text ar-only">أعلى درجة NPS للمشترين (أكتوبر) — أعلى درجة شهرية منذ إطلاق البرنامج.</div>
+        <div class="bh-stat-text ar-only">أعلى NPS للمشترين (أكتوبر) — أعلى نتيجة شهرية منذ إطلاق البرنامج، متجاوزةً الرقم القياسي السابق البالغ 15.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">Q/Q</div>
         <div class="bh-stat-text en-only">Quarterly recurring measurement cadence established — enabling trend tracking and impact validation.</div>
-        <div class="bh-stat-text ar-only">إيقاع قياس ربع سنوي متكرر — لتتبع الاتجاهات والتحقق من الأثر.</div>
+        <div class="bh-stat-text ar-only">دورة قياس ربع سنوية منتظمة — لمتابعة الاتجاهات والتحقق من الأثر.</div>
       </div>
     </div>
 
@@ -1364,13 +1366,13 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px">
       <div class="bh-full-image bh-contain bh-confidential" style="flex:1;min-width:280px;position:relative;margin:0;height:320px">
         <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1NTAK4g71Z1AeHuZPOs27kvJaIGiZc0pd" alt="Consumer NPS Growth H2-2024">
-        <span class="confidential-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Confidential</span>
-        <span class="case-visual-label">Consumer NPS Growth H2-2024</span>
+        <span class="confidential-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span class="en-only-inline">Confidential</span><span class="ar-only-inline">سرّي</span></span>
+        <span class="case-visual-label"><span class="en-only-inline">Consumer NPS Growth H2-2024</span><span class="ar-only-inline">نمو NPS المستهلكين — النصف الثاني 2024</span></span>
       </div>
       <div class="bh-full-image bh-contain bh-confidential" style="flex:1;min-width:280px;position:relative;margin:0;height:320px">
         <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1DiRQQrQiGYulEAIyqJ6-w1bX8bRFxwaV" alt="NPS by Emirate">
-        <span class="confidential-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Confidential</span>
-        <span class="case-visual-label">NPS by Emirate</span>
+        <span class="confidential-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span class="en-only-inline">Confidential</span><span class="ar-only-inline">سرّي</span></span>
+        <span class="case-visual-label"><span class="en-only-inline">NPS by Emirate</span><span class="ar-only-inline">NPS بحسب الإمارة</span></span>
       </div>
     </div>
 
@@ -1378,24 +1380,24 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <span class="bh-section-label"><span class="en-only-inline">Methodology</span><span class="ar-only-inline">المنهجية</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:24px">
       <p class="en-only">The NPS program followed a rigorous quantitative methodology. Survey distribution was triggered by key user actions (completing a property search, submitting an inquiry, or listing a property). The standard NPS question ("How likely are you to recommend...") was supplemented with follow-up open-ended questions to capture the "why" behind the score. Responses were segmented by user type (Buyers, Renters, Agents), platform (App vs Web), and geography (UAE, Egypt, and broader MENA).</p>
-      <p class="ar-only">اتبع برنامج NPS منهجية كمية صارمة. تم تفعيل توزيع الاستبيان بناءً على إجراءات المستخدم الرئيسية (إتمام بحث عقاري، إرسال استفسار، أو إدراج عقار). تم استكمال سؤال NPS القياسي بأسئلة مفتوحة لالتقاط "لماذا" وراء الدرجة. تم تقسيم الاستجابات حسب نوع المستخدم والمنصة والجغرافيا.</p>
+      <p class="ar-only">اتبع البرنامج منهجية كمية دقيقة. يُرسَل الاستبيان تلقائيًا بعد إجراءات محددة للمستخدم (إتمام بحث عن عقار، إرسال استفسار، أو إدراج عقار). وأُضيفت إلى سؤال NPS المعياري («ما مدى احتمال أن توصي بـ…») أسئلة مفتوحة لفهم السبب وراء التقييم. وقُسّمت الردود بحسب فئة المستخدم (مشترون، مستأجرون، وكلاء)، والمنصة (التطبيق أو الموقع)، والسوق (الإمارات، مصر، وبقية المنطقة).</p>
     </div>
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px">
-      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only"><strong>Sampling:</strong> Event-triggered distribution across all active user segments — ensuring representative coverage across Buyers, Renters, and Agents with statistically significant sample sizes per segment.</p><p class="ar-only"><strong>أخذ العينات:</strong> توزيع مُفعّل بالأحداث عبر جميع شرائح المستخدمين النشطين — ضمان تغطية تمثيلية بأحجام عينات ذات دلالة إحصائية.</p></div>
-      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only"><strong>Analysis:</strong> NPS = % Promoters − % Detractors. Monthly trend tracking with segment-level breakdowns, driver analysis on open-ended responses, and cross-tabulation by platform and market.</p><p class="ar-only"><strong>التحليل:</strong> NPS = % المروجين − % المنتقدين. تتبع شهري مع تحليلات على مستوى الشرائح وتحليل المحركات والجداول المتقاطعة.</p></div>
+      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only"><strong>Sampling:</strong> Event-triggered distribution across all active user segments — ensuring representative coverage across Buyers, Renters, and Agents with statistically significant sample sizes per segment.</p><p class="ar-only"><strong>العيّنة:</strong> إرسال مرتبط بإجراءات المستخدم لجميع شرائح المستخدمين النشطين — بما يضمن تمثيل المشترين والمستأجرين والوكلاء بأحجام عينات ذات دلالة إحصائية لكل شريحة.</p></div>
+      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only"><strong>Analysis:</strong> NPS = % Promoters − % Detractors. Monthly trend tracking with segment-level breakdowns, driver analysis on open-ended responses, and cross-tabulation by platform and market.</p><p class="ar-only"><strong>التحليل:</strong> NPS = نسبة المروّجين − نسبة المنتقدين. متابعة شهرية للاتجاهات مع تفصيل بحسب الشريحة، وتحليل لمحركات التقييم من الردود المفتوحة، وجداول تقاطعية بحسب المنصة والسوق.</p></div>
     </div>
 
     <!-- Qualtrics -->
-    <span class="bh-section-label"><span class="en-only-inline">Powered by Qualtrics</span><span class="ar-only-inline">مدعوم بـ Qualtrics</span></span>
+    <span class="bh-section-label"><span class="en-only-inline">Powered by Qualtrics</span><span class="ar-only-inline">بتقنية Qualtrics</span></span>
     <div class="bh-overview-grid">
       <div class="bh-card bh-card-light">
         <p class="en-only">We leveraged Qualtrics as the survey engine powering the entire NPS program. Qualtrics enabled us to design branching logic based on user type, automate event-triggered survey distribution through API integrations, and build real-time dashboards that stakeholders could self-serve. The platform's built-in text analytics (Text iQ) was used to automatically categorize open-ended responses into themes — turning thousands of verbatim comments into actionable insight clusters without manual coding.</p>
-        <p class="ar-only">استخدمنا Qualtrics كمحرك الاستبيان لبرنامج NPS بالكامل. مكّنتنا المنصة من تصميم منطق تفرعي حسب نوع المستخدم، وأتمتة توزيع الاستبيان عبر تكامل API، وبناء لوحات بيانات لحظية. استُخدم Text iQ لتصنيف الاستجابات المفتوحة تلقائياً إلى موضوعات.</p>
+        <p class="ar-only">اعتمدنا على Qualtrics محرّكًا لاستبيانات برنامج NPS بالكامل. أتاحت المنصة تصميم منطق تفرّع بحسب فئة المستخدم، وأتمتة إرسال الاستبيان عند وقوع إجراءات محددة عبر ربط API، وبناء لوحات معلومات لحظية يطّلع عليها أصحاب القرار بأنفسهم. واستُخدمت خاصية التحليل النصي (Text iQ) لتصنيف الردود المفتوحة تلقائيًا في موضوعات — فتحوّلت آلاف التعليقات الحرفية إلى مجموعات رؤى قابلة للتنفيذ دون ترميز يدوي.</p>
       </div>
       <div class="bh-meta-stack">
-        <div class="bh-card bh-card-dark"><p><strong>Survey Design:</strong> Branching logic by user type</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Distribution:</strong> API-triggered event-based delivery</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Analytics:</strong> Text iQ for open-end categorization</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Survey Design:</strong> Branching logic by user type</p><p class="ar-only"><strong>تصميم الاستبيان:</strong> منطق تفرّع بحسب فئة المستخدم</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Distribution:</strong> API-triggered event-based delivery</p><p class="ar-only"><strong>الإرسال:</strong> تلقائي عبر API عند وقوع إجراء محدد</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Analytics:</strong> Text iQ for open-end categorization</p><p class="ar-only"><strong>التحليل:</strong> Text iQ لتصنيف الردود المفتوحة</p></div>
       </div>
     </div>
 
@@ -1403,20 +1405,20 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px">
       <div class="bh-full-image bh-contain" style="flex:1;min-width:280px;position:relative;margin:0;height:280px">
         <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1UUBdKFjgh6RZu8CAae1IG64uro-_7Jjj" alt="Qualtrics Survey Flow">
-        <span class="case-visual-label">Qualtrics Survey Flow</span>
+        <span class="case-visual-label"><span class="en-only-inline">Qualtrics Survey Flow</span><span class="ar-only-inline">مسار الاستبيان في Qualtrics</span></span>
       </div>
       <div class="bh-full-image bh-contain bh-confidential" style="flex:1;min-width:280px;position:relative;margin:0;height:280px">
         <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1osTc9ygsgT2IavM1SKbjkMw75vKh39iu" alt="NPS Reporting Dashboard">
-        <span class="confidential-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Confidential</span>
-        <span class="case-visual-label">NPS Reporting Dashboard</span>
+        <span class="confidential-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span class="en-only-inline">Confidential</span><span class="ar-only-inline">سرّي</span></span>
+        <span class="case-visual-label"><span class="en-only-inline">NPS Reporting Dashboard</span><span class="ar-only-inline">لوحة تقارير NPS</span></span>
       </div>
     </div>
 
     <!-- Research Questions -->
     <span class="bh-section-label"><span class="en-only-inline">Research Questions</span><span class="ar-only-inline">أسئلة البحث</span></span>
     <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px">
-      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">What are the key satisfaction drivers and friction points across Buyers, Renters, and Agents?</p><p class="ar-only">ما هي محركات الرضا ونقاط الاحتكاك الرئيسية عبر المشترين والمستأجرين والوكلاء؟</p></div>
-      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">How does NPS vary by platform (App vs Web) and what product changes drive score improvement?</p><p class="ar-only">كيف يختلف NPS حسب المنصة (التطبيق مقابل الويب) وما تغييرات المنتج التي تحسن الدرجة؟</p></div>
+      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">What are the key satisfaction drivers and friction points across Buyers, Renters, and Agents?</p><p class="ar-only">ما أهم محركات الرضا ومواضع التعثر لدى المشترين والمستأجرين والوكلاء؟</p></div>
+      <div class="bh-card bh-card-dark" style="flex:1;min-width:280px"><p class="en-only">How does NPS vary by platform (App vs Web) and what product changes drive score improvement?</p><p class="ar-only">كيف يختلف NPS بين التطبيق والموقع، وما التغييرات في المنتج التي ترفع النتيجة؟</p></div>
     </div>
 
     <!-- Insights -->
@@ -1426,26 +1428,26 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-insight-card en-only"><strong>Buyer-Renter Divergence</strong><br>Buyers scored significantly higher (27–45) than Renters (-13 to 8). The renter journey had distinct friction points requiring targeted fixes.</div>
       <div class="bh-insight-card en-only"><strong>Actionable Verbatims</strong><br>Text iQ categorization revealed that search relevance, listing quality, and agent responsiveness were the top 3 drivers across all segments.</div>
       <div class="bh-insight-card en-only"><strong>Cadence Drives Accountability</strong><br>Monthly tracking created a rhythm where product teams could validate the impact of their improvements within one release cycle.</div>
-      <div class="bh-insight-card ar-only"><strong>نمو حصة المروجين</strong><br>المروجون استمروا فوق 45% — آخذين حصة من السلبيين والمنتقدين، مما يدل على تحسن مستمر في التجربة.</div>
-      <div class="bh-insight-card ar-only"><strong>اختلاف المشتري-المستأجر</strong><br>المشترون سجلوا أعلى بكثير (27-45) من المستأجرين (-13 إلى 8). رحلة المستأجر بها نقاط احتكاك مميزة.</div>
-      <div class="bh-insight-card ar-only"><strong>تعليقات قابلة للتنفيذ</strong><br>كشف تصنيف Text iQ أن ملاءمة البحث وجودة الإعلانات واستجابة الوكيل هي أهم 3 محركات.</div>
-      <div class="bh-insight-card ar-only"><strong>الإيقاع يخلق مسؤولية</strong><br>التتبع الشهري خلق إيقاعاً يمكن لفرق المنتج من خلاله التحقق من أثر تحسيناتهم خلال دورة إصدار واحدة.</div>
+      <div class="bh-insight-card ar-only"><strong>نمو حصة المروجين</strong><br>حافظ المروّجون على نسبة تفوق 45%، على حساب المحايدين والمنتقدين معًا — دلالة على تحسّن مستمر في التجربة.</div>
+      <div class="bh-insight-card ar-only"><strong>تباين بين المشترين والمستأجرين</strong><br>سجّل المشترون نتائج أعلى بكثير (27 إلى 45) من المستأجرين (-13 إلى 8). لرحلة المستأجر مواضع تعثر خاصة تتطلب معالجات موجّهة.</div>
+      <div class="bh-insight-card ar-only"><strong>تعليقات قابلة للتنفيذ</strong><br>كشف تصنيف Text iQ أن دقة نتائج البحث وجودة الإعلانات وسرعة تجاوب الوكلاء هي أهم 3 محركات لدى جميع الشرائح.</div>
+      <div class="bh-insight-card ar-only"><strong>الانتظام يصنع المساءلة</strong><br>المتابعة الشهرية أوجدت إيقاعًا ثابتًا يتيح لفرق المنتج التحقق من أثر تحسيناتها خلال دورة إصدار واحدة.</div>
     </div>
 
     <!-- Outcome -->
     <span class="bh-section-label"><span class="en-only-inline">Outcome</span><span class="ar-only-inline">النتيجة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:24px">
       <p class="en-only">The NPS program became the organization's primary voice-of-customer tool. Consumer NPS grew from 6 to 13 (+7 points) in H2-2024, with Buyer NPS peaking at 45 — the highest monthly score since program launch. The Qualtrics-powered pipeline enabled fully automated survey distribution, real-time dashboards, and Text iQ-driven verbatim analysis. It created cross-functional alignment for the first time and directly informed product roadmap priorities across search, listings, and agent experience.</p>
-      <p class="ar-only">أصبح برنامج NPS الأداة الرئيسية لصوت العميل في المؤسسة. نما NPS المستهلك من 6 إلى 13 (+7 نقاط) في النصف الثاني 2024، مع بلوغ NPS المشترين 45. مكّنت منصة Qualtrics من توزيع استبيانات مؤتمت بالكامل ولوحات بيانات لحظية وتحليل نصي. خلق توافقاً بين الفرق وأثّر مباشرة في أولويات خارطة طريق المنتج.</p>
+      <p class="ar-only">أصبح برنامج NPS الأداة الرئيسية لصوت العميل في المؤسسة. ارتفع NPS المستهلكين من 6 إلى 13 (+7 نقاط) في النصف الثاني من 2024، وبلغ NPS المشترين ذروته عند 45 — أعلى نتيجة شهرية منذ إطلاق البرنامج. وأتاحت منظومة Qualtrics إرسالًا مؤتمتًا بالكامل للاستبيانات، ولوحات معلومات لحظية، وتحليلًا للتعليقات عبر Text iQ. ولأول مرة توافقت الفرق المختلفة على مرجع واحد، وانعكست النتائج مباشرة على أولويات خارطة طريق المنتج في البحث والإعلانات وتجربة الوكلاء.</p>
     </div>
 
     <!-- Presenting photo — outcome (flipped) -->
     <div class="bh-full-image" style="position:relative;height:500px">
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1Goa4bkujfvPndJS4esy2JNdp8BVWgBWp" alt="Emad presenting results to leadership">
-      <span class="case-visual-label">Presenting Results to Leadership</span>
+      <span class="case-visual-label"><span class="en-only-inline">Presenting Results to Leadership</span><span class="ar-only-inline">عرض النتائج على الإدارة العليا</span></span>
     </div>
 
-    <div style="text-align:center;padding:20px 0"><a href="https://www.propertyfinder.ae" target="_blank" style="display:inline-block;background:#EB5E4F;color:#fff;padding:14px 32px;border-radius:100px;font-weight:600;font-size:0.9rem;text-decoration:none;font-family:var(--font-body);transition:all 0.3s ease">Visit propertyfinder.ae &rarr;</a></div>
+    <div style="text-align:center;padding:20px 0"><a href="https://www.propertyfinder.ae" target="_blank" style="display:inline-block;background:#EB5E4F;color:#fff;padding:14px 32px;border-radius:100px;font-weight:600;font-size:0.9rem;text-decoration:none;font-family:var(--font-body);transition:all 0.3s ease"><span class="en-only-inline">Visit propertyfinder.ae &rarr;</span><span class="ar-only-inline">زيارة propertyfinder.ae &larr;</span></a></div>
 
   </div>
 </div>
@@ -1456,9 +1458,9 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
   <div class="case-hero">
     <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1-k2ig7FeWI6u4rp3itP13TkYgKUiciQ6" alt="Mars Store Audit Field Photo" style="width:100%;height:100%;object-fit:cover;display:block">
     <div class="case-hero-overlay">
-      <span class="case-type-badge badge-quant">Quantitative</span>
+      <span class="case-type-badge badge-quant"><span class="en-only-inline">Quantitative</span><span class="ar-only-inline">كمي</span></span>
       <h1 class="en-only">Global FMCG — Traditional Trade Store Audit</h1>
-      <h1 class="ar-only">شركة FMCG عالمية — تدقيق متاجر التجارة التقليدية</h1>
+      <h1 class="ar-only">شركة سلع استهلاكية عالمية — تدقيق متاجر التجارة التقليدية</h1>
     </div>
   </div>
   <div class="case-content">
@@ -1468,12 +1470,12 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <div class="bh-overview-grid">
       <div class="bh-card bh-card-light">
         <p class="en-only">Quarterly traditional trade store audit covering 1,000 stores across Cairo for Mars Inc. — tracking Numeric Distribution (ND), Share of Availability (SOA), and White Space metrics for Chocolate and Gum categories against 5 competing manufacturers. The audit quantified Mars' shelf performance and identified precise channel-level gaps to inform commercial strategy.</p>
-        <p class="ar-only">تدقيق ربع سنوي لمتاجر التجارة التقليدية شمل 1,000 متجر في القاهرة لشركة مارس — تتبع التوزيع العددي وحصة التوفر والمساحة البيضاء لفئات الشوكولاتة والعلكة مقابل 5 مصنعين منافسين.</p>
+        <p class="ar-only">تدقيق ربع سنوي لمتاجر التجارة التقليدية شمل 1,000 متجر في القاهرة لصالح شركة مارس — يرصد التوزيع العددي (ND) وحصة التوافر (SOA) والفرص غير المغطاة (White Space) في فئتي الشوكولاتة والعلكة مقارنةً بـ5 مصنّعين منافسين. قاس التدقيق أداء مارس على الرف وحدّد بدقة الفجوات على مستوى كل قناة لدعم الاستراتيجية التجارية.</p>
       </div>
       <div class="bh-meta-stack">
-        <div class="bh-card bh-card-dark"><p><strong>Agency:</strong> ADHOC Research — Amplifying Your Reach</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Tools:</strong> Excel, PowerPoint, Field Audit App</p></div>
-        <div class="bh-card bh-card-dark"><p><strong>Industry:</strong> FMCG / Chocolate & Gum</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Agency:</strong> ADHOC Research — Amplifying Your Reach</p><p class="ar-only"><strong>الوكالة:</strong> ADHOC Research</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Tools:</strong> Excel, PowerPoint, Field Audit App</p><p class="ar-only"><strong>الأدوات:</strong> Excel، PowerPoint، تطبيق التدقيق الميداني</p></div>
+        <div class="bh-card bh-card-dark"><p class="en-only"><strong>Industry:</strong> FMCG / Chocolate & Gum</p><p class="ar-only"><strong>القطاع:</strong> السلع الاستهلاكية / الشوكولاتة والعلكة</p></div>
       </div>
     </div>
 
@@ -1481,7 +1483,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <span class="bh-section-label"><span class="en-only-inline">Problem</span><span class="ar-only-inline">المشكلة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:48px">
       <p class="en-only">Mars Inc. needed a systematic, recurring measurement of its distribution reach and shelf visibility across Egypt's fragmented traditional trade channel. With 49,000+ outlets in Cairo alone and fierce competition from Mondelez (93% ND), Edita, and Corona, the brand lacked granular channel-level data to identify where distribution gaps and chiller compliance issues were costing them market share.</p>
-      <p class="ar-only">احتاجت مارس لقياس منهجي ومتكرر لمدى توزيعها ورؤيتها على الرف عبر قناة التجارة التقليدية المجزأة في مصر. مع 49,000+ منفذ في القاهرة ومنافسة شرسة، كانت العلامة تفتقر لبيانات مفصلة على مستوى القنوات.</p>
+      <p class="ar-only">احتاجت مارس إلى قياس منهجي ودوري لمدى انتشار توزيعها وحضورها على الرف في قناة التجارة التقليدية المتشعبة في مصر. فمع أكثر من 49,000 منفذ بيع في القاهرة وحدها ومنافسة شرسة من مونديليز (توزيع عددي 93%) وإيديتا وكورونا، كانت العلامة تفتقر إلى بيانات تفصيلية على مستوى القنوات تكشف أين تكلّفها فجوات التوزيع ومخالفات الثلاجات حصةً من السوق.</p>
     </div>
 
     <!-- Results in Numbers -->
@@ -1490,32 +1492,32 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-stat-card">
         <div class="bh-stat-num">84%</div>
         <div class="bh-stat-text en-only">Mars Total ND — surged +13pp from 71% in Q4. Growth across all segments: Bite Size +21pp, Take Home +20pp, Wafers +17pp.</div>
-        <div class="bh-stat-text ar-only">التوزيع العددي الكلي لمارس — ارتفع +13 نقطة من 71% في الربع الرابع.</div>
+        <div class="bh-stat-text ar-only">إجمالي التوزيع العددي لمارس — بارتفاع 13 نقطة مئوية عن 71% في الربع الرابع. نمو في جميع الشرائح: الحجم الصغير +21، العبوات المنزلية +20، الويفر +17.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">42%</div>
         <div class="bh-stat-text en-only">Mars Total SOA — grew +7pp. Now leads Filled Bars (40% vs Mondelez 36%). SOA leadership flip achieved.</div>
-        <div class="bh-stat-text ar-only">حصة التوفر الكلية لمارس — نمت +7 نقاط. تتصدر الآن في الألواح المحشوة.</div>
+        <div class="bh-stat-text ar-only">إجمالي حصة التوافر لمارس — بزيادة 7 نقاط مئوية. تتصدر الآن الأصابع المحشوة (40% مقابل 36% لمونديليز).</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">1K</div>
         <div class="bh-stat-text en-only">Stores audited across 7 channel types in Cairo — Kiosks, Groceries, Supermarkets, Mekla, and Convenience Stores.</div>
-        <div class="bh-stat-text ar-only">متجر تم تدقيقه عبر 7 أنواع قنوات في القاهرة — أكشاك وبقالات وسوبرماركت وميكلا.</div>
+        <div class="bh-stat-text ar-only">متجر جرى تدقيقه في 7 أنواع من القنوات بالقاهرة — أكشاك وبقالات وسوبرماركت ومقلات ومتاجر صغيرة.</div>
       </div>
       <div class="bh-stat-card">
         <div class="bh-stat-num">89</div>
         <div class="bh-stat-text en-only">Chocolate SKUs tracked across 5 manufacturers — with 31 Mars SKUs including Galaxy, Snickers, Twix, Bounty, and M&M's.</div>
-        <div class="bh-stat-text ar-only">وحدة SKU شوكولاتة تم تتبعها عبر 5 مصنعين — مع 31 SKU لمارس.</div>
+        <div class="bh-stat-text ar-only">صنف شوكولاتة (SKU) جرى رصده لدى 5 مصنّعين — منها 31 صنفًا لمارس تشمل جالاكسي وسنيكرز وتويكس وباونتي وM&M's.</div>
       </div>
     </div>
 
     <!-- Methodology -->
     <span class="bh-section-label"><span class="en-only-inline">Methodology</span><span class="ar-only-inline">المنهجية</span></span>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:48px">
-      <div class="bh-card bh-card-dark"><p><strong>Sampling:</strong> 1,000 stores weighted to reflect Cairo census distribution (49,142 total outlets). Sample mirrors store-type proportions: Grocery 58%, Kiosk 30%, Mekla 5.4%, Supermarket 4.5%.</p></div>
-      <div class="bh-card bh-card-dark"><p><strong>KPIs Tracked:</strong> Numeric Distribution (% stores stocking brand), Share of Availability (% shelf facings), White Space (% category stores without brand), Chiller compliance.</p></div>
-      <div class="bh-card bh-card-dark"><p><strong>Scope:</strong> Chocolate (5 segments: Wafers, Filled Bars, Tablets, Take Home, Bite Size) + Gum category. Q/Q trend tracking Q4-2025 vs Q1-2026.</p></div>
-      <div class="bh-card bh-card-dark"><p><strong>Analysis:</strong> Channel-level breakdowns across 7 store types, manufacturer-level competitive benchmarking, sub-brand deep dives (Galaxy, Snickers, M&M's, EXTRA).</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Sampling:</strong> 1,000 stores weighted to reflect Cairo census distribution (49,142 total outlets). Sample mirrors store-type proportions: Grocery 58%, Kiosk 30%, Mekla 5.4%, Supermarket 4.5%.</p><p class="ar-only"><strong>العيّنة:</strong> 1,000 متجر موزونة لتعكس توزيع تعداد منافذ القاهرة (49,142 منفذًا). تطابق العيّنة نسب أنواع المتاجر: بقالة 58%، كشك 30%، مقلة 5.4%، سوبرماركت 4.5%.</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>KPIs Tracked:</strong> Numeric Distribution (% stores stocking brand), Share of Availability (% shelf facings), White Space (% category stores without brand), Chiller compliance.</p><p class="ar-only"><strong>المؤشرات:</strong> التوزيع العددي (نسبة المتاجر التي تبيع العلامة)، حصة التوافر (نسبة الواجهات على الرف)، الفرص غير المغطاة (نسبة متاجر الفئة التي لا تبيع العلامة)، والالتزام بمعايير الثلاجات.</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Scope:</strong> Chocolate (5 segments: Wafers, Filled Bars, Tablets, Take Home, Bite Size) + Gum category. Q/Q trend tracking Q4-2025 vs Q1-2026.</p><p class="ar-only"><strong>النطاق:</strong> الشوكولاتة (5 شرائح: الويفر، الأصابع المحشوة، الألواح، العبوات المنزلية، الحجم الصغير) وفئة العلكة. مقارنة ربع سنوية بين الربع الرابع 2025 والربع الأول 2026.</p></div>
+      <div class="bh-card bh-card-dark"><p class="en-only"><strong>Analysis:</strong> Channel-level breakdowns across 7 store types, manufacturer-level competitive benchmarking, sub-brand deep dives (Galaxy, Snickers, M&M's, EXTRA).</p><p class="ar-only"><strong>التحليل:</strong> تفصيل على مستوى القناة لـ7 أنواع من المتاجر، مقارنة مرجعية بين المصنّعين، وتحليل معمّق للعلامات الفرعية (جالاكسي، سنيكرز، M&M's، EXTRA).</p></div>
     </div>
 
     <!-- Key Findings -->
@@ -1528,13 +1530,13 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <div class="bh-insight-card en-only"><strong>Channel Gaps: Kiosk & Small Grocery</strong><br>Galaxy trails Cadbury in Kiosk (75% vs 85%) and Small Grocery (70% vs 81%). These highest-volume channels offer the most headroom for growth.</div>
       <div class="bh-insight-card en-only"><strong>Chiller Abuse at 84%</strong><br>Mars chiller abuse remains critically high — Mekla at 92% and Kiosk at 90% are the worst offenders. Compliance is a direct lever for brand visibility.</div>
       <div class="bh-insight-card en-only"><strong>GUM: EXTRA ND Doubled</strong><br>EXTRA ND nearly doubled from 7% to 13%. But SOA at 3% vs Mondelez 90% signals near-zero shelf depth — urgently need secondary placement.</div>
-      <div class="bh-insight-card ar-only"><strong>ارتفاع التوزيع العددي لمارس إلى 84%</strong><br>ارتفع +13 نقطة. نمو عبر جميع الشرائح — أقوى المكاسب في المتاجر الصغيرة والأكشاك.</div>
-      <div class="bh-insight-card ar-only"><strong>انقلاب قيادة حصة التوفر</strong><br>نمت حصة مارس من 35% إلى 42% بينما انخفضت مونديليز من 38% إلى 32%.</div>
-      <div class="bh-insight-card ar-only"><strong>طفرة M&M's</strong><br>ارتفع التوزيع من 36% إلى 57% مع 100% حصة توفر وصفر منافسة.</div>
-      <div class="bh-insight-card ar-only"><strong>جالكسي تابلت +20 نقطة</strong><br>قفز التوزيع من 56% إلى 76% وحصة التوفر من 33% إلى 44%.</div>
-      <div class="bh-insight-card ar-only"><strong>فجوات القنوات</strong><br>جالكسي تتأخر عن كادبوري في الأكشاك والبقالة الصغيرة.</div>
-      <div class="bh-insight-card ar-only"><strong>سوء استخدام الثلاجات 84%</strong><br>سوء الاستخدام مرتفع جداً — ميكلا 92% والأكشاك 90%.</div>
-      <div class="bh-insight-card ar-only"><strong>العلكة: تضاعف توزيع EXTRA</strong><br>ارتفع من 7% إلى 13% لكن حصة الرف 3% مقابل 90% لمونديليز.</div>
+      <div class="bh-insight-card ar-only"><strong>ارتفاع التوزيع العددي لمارس إلى 84%</strong><br>بارتفاع 13 نقطة مئوية عن 71%. نمو في جميع الشرائح — الحجم الصغير +21، العبوات المنزلية +20، الويفر +17، الأصابع المحشوة +13. أقوى المكاسب في المتاجر الصغيرة (+24) والأكشاك (+19).</div>
+      <div class="bh-insight-card ar-only"><strong>مارس تنتزع صدارة حصة التوافر</strong><br>ارتفعت حصة مارس من 35% إلى 42% (+7 نقاط مئوية) بينما تراجعت مونديليز من 38% إلى 32%. وتتصدر مارس الآن الأصابع المحشوة بـ40% مقابل 36% — انقلاب في موازين المنافسة.</div>
+      <div class="bh-insight-card ar-only"><strong>قفزة M&M's</strong><br>قفز التوزيع العددي من 36% إلى 57% (+21 نقطة مئوية) بحصة توافر 100% ودون أي منافسة في الشريحة. الأكشاك (51%) هي الفجوة الأولى الواجب سدّها.</div>
+      <div class="bh-insight-card ar-only"><strong>ألواح جالاكسي: +20 نقطة</strong><br>قفز التوزيع العددي من 56% إلى 76%، وحصة التوافر من 33% إلى 44%، وخسرت مونديليز 11 نقطة مئوية من حصة التوافر. تبقى المقلات (توزيع 67%) أبرز فجوة توزيع.</div>
+      <div class="bh-insight-card ar-only"><strong>فجوات القنوات: الأكشاك والبقالات الصغيرة</strong><br>جالاكسي متأخرة عن كادبوري في الأكشاك (75% مقابل 85%) والبقالات الصغيرة (70% مقابل 81%). هاتان القناتان الأعلى حجمًا هما الأوسع مجالًا للنمو.</div>
+      <div class="bh-insight-card ar-only"><strong>سوء استخدام الثلاجات 84%</strong><br>سوء استخدام ثلاجات مارس ما زال مرتفعًا للغاية — المقلات (92%) والأكشاك (90%) الأسوأ. الالتزام بالمعايير رافعة مباشرة لظهور العلامة.</div>
+      <div class="bh-insight-card ar-only"><strong>العلكة: تضاعف توزيع EXTRA</strong><br>كاد التوزيع العددي لـEXTRA يتضاعف من 7% إلى 13%. لكن حصة توافر 3% مقابل 90% لمونديليز تعني حضورًا شبه معدوم على الرف — والحاجة ملحّة إلى نقاط عرض إضافية.</div>
     </div>
 
     <!-- Report Preview -->
@@ -1546,11 +1548,11 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1H4NmulRy7NjdO-AVigfdO20U85PIJarV" alt="Key Findings Preview" style="opacity:0.7">
     </div>
     <div class="mars-access-cta">
-      <p style="color:#555;font-size:0.95rem;margin-bottom:20px"><span class="en-only-inline">The full 30+ slide report includes channel deep-dives, sub-brand analysis, and chiller compliance data.</span><span class="ar-only-inline">التقرير الكامل يتضمن 30+ شريحة تشمل تحليلات القنوات والعلامات الفرعية والثلاجات.</span></p>
+      <p style="color:#555;font-size:0.95rem;margin-bottom:20px"><span class="en-only-inline">The full 30+ slide report includes channel deep-dives, sub-brand analysis, and chiller compliance data.</span><span class="ar-only-inline">التقرير الكامل (أكثر من 30 شريحة) يتضمن تحليلات معمّقة للقنوات والعلامات الفرعية وبيانات الالتزام بمعايير الثلاجات.</span></p>
       <button class="mars-access-btn" onclick="toggleMarsAccessForm(this)">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         <span class="en-only-inline">Request Full Report Access</span>
-        <span class="ar-only-inline">طلب الوصول للتقرير الكامل</span>
+        <span class="ar-only-inline">اطلب التقرير الكامل</span>
       </button>
       <div class="mars-access-form" id="marsAccessForm">
         <input type="email" placeholder="your@email.com" id="marsEmailInput">
@@ -1566,7 +1568,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
     <span class="bh-section-label" style="margin-top:48px"><span class="en-only-inline">Outcome</span><span class="ar-only-inline">النتيجة</span></span>
     <div class="bh-card bh-card-light" style="margin-bottom:24px">
       <p class="en-only">The quarterly audit became Mars Egypt's primary instrument for commercial planning — directly shaping distribution priorities, field team KPIs, and chiller compliance targets. Key wins included closing the SOA leadership gap with Mondelez in Filled Bars, identifying Kiosk and Small Grocery as the highest-ROI channels for ND expansion, and establishing a recurring Q/Q measurement cadence that enabled data-driven territory planning.</p>
-      <p class="ar-only">أصبح التدقيق الربع سنوي الأداة الأساسية للتخطيط التجاري لمارس مصر — شكل مباشرة أولويات التوزيع ومؤشرات أداء الفريق الميداني وأهداف الامتثال. شمل إغلاق فجوة القيادة مع مونديليز وتحديد الأكشاك والبقالة كأعلى القنوات عائداً.</p>
+      <p class="ar-only">أصبح التدقيق الربع سنوي الأداة الأساسية للتخطيط التجاري في مارس مصر، وأسهم مباشرةً في تحديد أولويات التوزيع ومؤشرات أداء الفريق الميداني ومستهدفات الالتزام بمعايير الثلاجات. من أبرز المكاسب: سدّ فجوة صدارة حصة التوافر مع مونديليز في الأصابع المحشوة، وتحديد الأكشاك والبقالات الصغيرة بوصفها القنوات الأعلى عائدًا لتوسيع التوزيع العددي، وإرساء دورة قياس ربع سنوية تدعم تخطيط المناطق بالبيانات.</p>
     </div>
 
   </div>
@@ -1589,7 +1591,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
       <form id="requestForm" onsubmit="submitRequest(event)">
         <div class="modal-field">
           <label><span class="en-only-inline">Your Name</span><span class="ar-only-inline">اسمك</span></label>
-          <input type="text" name="name" placeholder="John Doe" required>
+          <input type="text" name="name" placeholder="John Doe" data-ar-placeholder="الاسم الكامل" required>
         </div>
         <div class="modal-field">
           <label><span class="en-only-inline">Email</span><span class="ar-only-inline">البريد الإلكتروني</span></label>
@@ -1598,15 +1600,15 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
         <div class="modal-field">
           <label><span class="en-only-inline">Type of Request</span><span class="ar-only-inline">نوع الطلب</span></label>
           <select name="request_type">
-            <option value="UX Research Project">UX Research Project</option>
-            <option value="Consultation">Consultation</option>
-            <option value="Hiring">Hiring</option>
-            <option value="Other">Other</option>
+            <option value="UX Research Project" data-ar="مشروع بحث تجربة مستخدم">UX Research Project</option>
+            <option value="Consultation" data-ar="استشارة">Consultation</option>
+            <option value="Hiring" data-ar="توظيف">Hiring</option>
+            <option value="Other" data-ar="أخرى">Other</option>
           </select>
         </div>
         <div class="modal-field">
           <label><span class="en-only-inline">Message</span><span class="ar-only-inline">الرسالة</span></label>
-          <textarea name="message" placeholder="Tell me about your project or question..." required></textarea>
+          <textarea name="message" placeholder="Tell me about your project or question..." data-ar-placeholder="أخبرني عن مشروعك أو سؤالك..." required></textarea>
         </div>
         <button type="submit" class="modal-submit"><span class="en-only-inline">Send Request</span><span class="ar-only-inline">إرسال الطلب</span></button>
       </form>
@@ -1614,7 +1616,7 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
         <div class="check-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>
         <h4 class="en-only">Request Sent!</h4><h4 class="ar-only">تم الإرسال!</h4>
         <p class="en-only">Thanks for reaching out. I'll get back to you within 24 hours.</p>
-        <p class="ar-only">شكرًا للتواصل. سأرد عليك خلال 24 ساعة.</p>
+        <p class="ar-only">شكرًا لتواصلك. سأرد عليك خلال 24 ساعة.</p>
       </div>
     </div>
     <!-- BOOK MEETING -->
@@ -1624,12 +1626,12 @@ html[lang="ar"] .ar-only.contact-links { display: flex; }
         <p class="ar-only">احجز مكالمة استكشافية مجانية لمدة 30 دقيقة لمناقشة احتياجاتك البحثية.</p>
         <a href="https://calendar.app.google/xRvgteQXNbqdE8uD7" target="_blank" class="book-meeting-btn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          <span class="en-only-inline">Book on Google Calendar</span><span class="ar-only-inline">احجز عبر Google Calendar</span>
+          <span class="en-only-inline">Book on Google Calendar</span><span class="ar-only-inline">احجز عبر تقويم Google</span>
         </a>
         <div class="book-meeting-info">
-          <span>&#128336; 30 min</span>
+          <span><span class="en-only-inline">&#128336; 30 min</span><span class="ar-only-inline">&#128336; 30 دقيقة</span></span>
           <span>&#127760; Google Meet</span>
-          <span>&#128274; Free</span>
+          <span><span class="en-only-inline">&#128274; Free</span><span class="ar-only-inline">&#128274; مجانًا</span></span>
         </div>
       </div>
     </div>
@@ -1645,7 +1647,25 @@ function setLang(lang) {
   html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
   document.getElementById('btnEn').classList.toggle('active', lang === 'en');
   document.getElementById('btnAr').classList.toggle('active', lang === 'ar');
+  // form options and placeholders cannot hold two language spans, so swap their text here
+  document.querySelectorAll('[data-ar]').forEach(el => {
+    if (!el.dataset.en) el.dataset.en = el.textContent;
+    el.textContent = lang === 'ar' ? el.dataset.ar : el.dataset.en;
+  });
+  document.querySelectorAll('[data-ar-placeholder]').forEach(el => {
+    if (!el.dataset.enPlaceholder) el.dataset.enPlaceholder = el.placeholder;
+    el.placeholder = lang === 'ar' ? el.dataset.arPlaceholder : el.dataset.enPlaceholder;
+  });
+  document.title = lang === 'ar' ? 'عماد نصر — أبحاث المستخدم والرؤى وذكاء السوق' : EN_TITLE;
+  try { localStorage.setItem('lang', lang); } catch (e) {}
 }
+const EN_TITLE = document.title;
+// Open in Arabic from a link (?lang=ar) or when the visitor chose Arabic last time
+(function () {
+  let lang = null;
+  try { lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); } catch (e) {}
+  if (lang === 'ar') setLang('ar');
+})();
 
 window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
@@ -1878,7 +1898,7 @@ function toggleCvMore(btn) {
   const en = btn.querySelector('.cv-more-label-en');
   const ar = btn.querySelector('.cv-more-label-ar');
   if (en) en.textContent = opened ? 'Show less' : '+2 more';
-  if (ar) ar.textContent = opened ? 'عرض أقل' : '+2 إضافي';
+  if (ar) ar.textContent = opened ? 'عرض أقل' : '+2 أخرى';
 }
 
 // Talk modal
