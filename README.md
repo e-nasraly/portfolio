@@ -1,2 +1,2 @@
 # portfolio
-UX Research &amp; Insights Lead Portfolio
+Senior UX Researcher portfolio: user research, insights and market intelligence
